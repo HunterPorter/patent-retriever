@@ -1,0 +1,2165 @@
+{
+    "authorTop5Result": [
+      {
+        "entryId": "http://arxiv.org/abs/2305.15075v1",
+        "updated": "2023-05-24T11:56:01",
+        "published": "2023-05-24T11:56:01",
+        "title": "HuatuoGPT, towards Taming Language Model to Be a Doctor",
+        "authors": [
+          "Hongbo Zhang",
+          "Junying Chen",
+          "Feng Jiang",
+          "Fei Yu",
+          "Zhihong Chen",
+          "Jianquan Li",
+          "Guiming Chen",
+          "Xiangbo Wu",
+          "Zhiyi Zhang",
+          "Qingying Xiao",
+          "Xiang Wan",
+          "Benyou Wang",
+          "Haizhou Li"
+        ],
+        "summary": "  In this paper, we present HuatuoGPT, a large language model (LLM) for medical\nconsultation. The core recipe of HuatuoGPT is to leverage both\n\\textit{distilled data from ChatGPT} and \\textit{real-world data from doctors}\nin the supervised fine-tuned stage. The responses of ChatGPT are usually\ndetailed, well-presented and informative while it cannot perform like a doctor\nin many aspects, e.g. for integrative diagnosis. We argue that real-world data\nfrom doctors would be complementary to distilled data in the sense the former\ncould tame a distilled language model to perform like doctors. To better\nleverage the strengths of both data, we train a reward model to align the\nlanguage model with the merits that both data bring, following an RLAIF\n(reinforced learning from AI feedback) fashion. To evaluate and benchmark the\nmodels, we propose a comprehensive evaluation scheme (including automatic and\nmanual metrics). Experimental results demonstrate that HuatuoGPT achieves\nstate-of-the-art results in performing medical consultation among open-source\nLLMs in GPT-4 evaluation, human evaluation, and medical benchmark datasets. It\nis worth noting that by using additional real-world data and RLAIF, the\ndistilled language model (i.e., HuatuoGPT) outperforms its teacher model\nChatGPT in most cases. Our code, data, and models are publicly available at\n\\url{https://github.com/FreedomIntelligence/HuatuoGPT}. The online demo is\navailable at \\url{https://www.HuatuoGPT.cn/}.\n",
+        "comment": null,
+        "journalRef": null,
+        "doi": null,
+        "primaryCategory": "cs.CL",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "links": [
+          {
+            "href": "http://arxiv.org/abs/2305.15075v1",
+            "title": "",
+            "rel": "alternate",
+            "contentType": "text/html"
+          },
+          {
+            "href": "http://arxiv.org/pdf/2305.15075v1",
+            "title": "pdf",
+            "rel": "related",
+            "contentType": "application/pdf"
+          }
+        ],
+        "pdfUrl": "http://arxiv.org/pdf/2305.15075v1",
+        "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+        "paramCount": 0,
+        "finalResult": "文章《HuatuoGPT：驯服语言模型成为医生》提出了一种面向医疗咨询的大型语言模型（LLM）——HuatuoGPT。其核心方案是结合从ChatGPT蒸馏的数据和真实医生对话数据，在监督微调（SFT）阶段进行混合训练，并通过强化学习与AI反馈（RLAIF）进一步优化模型，使其兼具“医生般专业”和“患者友好”的特性。\n\n具体方案概要如下：\n\n1. **数据混合策略**：\n   - **蒸馏数据**：利用ChatGPT生成的医疗指令和对话数据，使模型具备流畅、结构清晰、信息丰富的对话能力。\n   - **真实数据**：采集真实医患对话，使模型学习医生的诊断逻辑、提问方式和专业术语，提升诊断准确性和交互能力。\n\n2. **两阶段训练方法**：\n   - **第一阶段（SFT）**：将蒸馏数据与真实数据混合，训练模型初步具备医生风格的对话能力。\n   - **第二阶段（RLAIF）**：引入奖励模型，通过AI反馈（如GPT-4评分）对模型输出进行强化学习优化，使其在保持信息丰富性的同时，更贴近医生的诊断行为。\n\n3. **评估体系**：\n   - 采用自动评估（GPT-4评分、BLEU、ROUGE等）和人工评估相结合的方式，全面衡量模型在单轮问答和多轮对话中的表现。\n   - 实验结果表明，HuatuoGPT在多个中文医疗基准数据集上达到SOTA水平，并在多数场景下优于ChatGPT和现有开源医疗模型。\n\n4. **核心优势**：\n   - 能够像医生一样主动提问，引导患者提供更详细的症状信息。\n   - 诊断和治疗建议更准确、个性化，而非泛泛而谈。\n   - 支持中文医疗场景，有助于缓解医疗资源分布不均的问题。\n\n5. **开源与应用**：\n   - 模型、训练数据和代码均已开源，便于学术研究和实际部署。\n   - 在线演示平台已上线，可供公众体验。\n\n总结：HuatuoGPT通过融合AI生成数据与真实医患数据，并结合RLAIF技术，成功“驯服”语言模型，使其在医疗咨询场景中表现得更像一名专业医生，兼具诊断能力和患者沟通技巧，为AI在医疗领域的落地提供了重要参考。"
+      },
+      {
+        "entryId": "http://arxiv.org/abs/2311.09774v2",
+        "updated": "2024-09-15T08:41:01",
+        "published": "2023-11-16T10:56:24",
+        "title": "HuatuoGPT-II, One-stage Training for Medical Adaption of LLMs",
+        "authors": [
+          "Junying Chen",
+          "Xidong Wang",
+          "Ke Ji",
+          "Anningzhe Gao",
+          "Feng Jiang",
+          "Shunian Chen",
+          "Hongbo Zhang",
+          "Dingjie Song",
+          "Wenya Xie",
+          "Chuyi Kong",
+          "Jianquan Li",
+          "Xiang Wan",
+          "Haizhou Li",
+          "Benyou Wang"
+        ],
+        "summary": "  Adapting a language model into a specific domain, a.k.a `domain adaption', is\na common practice when specialized knowledge, e.g. medicine, is not\nencapsulated in a general language model like Llama2. The challenge lies in the\nheterogeneity of data across the two training stages, as it varies in\nlanguages, genres, or formats. To tackle this and simplify the learning\nprotocol, we propose to transform heterogeneous data, from the both\npre-training and supervised stages, into a unified, simple input-output pair\nformat. We validate the new protocol in the domains where proprietary LLMs like\nChatGPT perform relatively poorly, such as Traditional Chinese Medicine. The\ndeveloped model, HuatuoGPT-II, has shown state-of-the-art performance in\nChinese medicine domain on a number of benchmarks, e.g. medical licensing\nexams. It even outperforms proprietary models like ChatGPT and GPT-4 in some\naspects, especially in Traditional Chinese Medicine. Expert manual evaluations\nfurther validate HuatuoGPT-II's advantages over existing LLMs. Notably,\nHuatuoGPT-II was benchmarked in a fresh Chinese National Medical Licensing\nExamination where it achieved the best performance, showcasing not only its\neffectiveness but also its generalization capabilities.\n",
+        "comment": null,
+        "journalRef": null,
+        "doi": null,
+        "primaryCategory": "cs.CL",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "links": [
+          {
+            "href": "http://arxiv.org/abs/2311.09774v2",
+            "title": "",
+            "rel": "alternate",
+            "contentType": "text/html"
+          },
+          {
+            "href": "http://arxiv.org/pdf/2311.09774v2",
+            "title": "pdf",
+            "rel": "related",
+            "contentType": "application/pdf"
+          }
+        ],
+        "pdfUrl": "http://arxiv.org/pdf/2311.09774v2",
+        "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+        "paramCount": 0,
+        "finalResult": null
+      },
+      {
+        "entryId": "https://arxiv.org/abs/2305.15075",
+        "updated": null,
+        "published": "2023",
+        "title": "Huatuogpt, towards taming language model to be a doctor",
+        "authors": [
+          "H Zhang",
+          " J Chen",
+          " F Jiang",
+          " F Yu",
+          " Z Chen",
+          " J Li… - arXiv preprint arXiv …",
+          " 2023 - arxiv.org"
+        ],
+        "summary": "… In this paper, we present HuatuoGPT, a large language model (LLM) for medical consultation. The core recipe of HuatuoGPT is to leverage both distilled data from ChatGPT and real-…",
+        "comment": null,
+        "journalRef": null,
+        "doi": null,
+        "primaryCategory": null,
+        "categories": null,
+        "links": null,
+        "pdfUrl": null,
+        "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+        "paramCount": 0,
+        "finalResult": "文章《HuatuoGPT：驯服语言模型成为医生》提出了一种专为医疗咨询设计的大语言模型（LLM）——HuatuoGPT。其核心方案是结合两种数据来源进行监督微调：一是从ChatGPT蒸馏出的数据，二是来自真实医生的实际对话数据。ChatGPT生成的回答虽然详尽、结构良好且信息丰富，但在许多医疗场景（如综合诊断）中无法像医生一样表现。作者认为，真实医生数据可以弥补这一不足，使模型更贴近医生的行为模式。\n\n为了充分利用两种数据的优势，HuatuoGPT采用强化学习从AI反馈（RLAIF）的方法，训练奖励模型以对齐语言模型与两种数据的优点。此外，文章提出了一套全面的评估体系（包括自动和人工指标），实验结果表明，HuatuoGPT在GPT-4评估、人工评估和医学基准数据集中均达到开源LLM中的最先进水平。值得注意的是，通过引入真实医生数据和RLAIF方法，HuatuoGPT在多数情况下甚至超越了其“教师模型”ChatGPT。\n\n代码、数据和模型已在GitHub公开，同时提供在线演示。这一研究为医疗领域语言模型的开发提供了重要参考。"
+      },
+      {
+        "entryId": "http://arxiv.org/abs/2407.13301v2",
+        "updated": "2024-09-15T08:43:17",
+        "published": "2024-07-18T09:06:27",
+        "title": "CoD, Towards an Interpretable Medical Agent using Chain of Diagnosis",
+        "authors": [
+          "Junying Chen",
+          "Chi Gui",
+          "Anningzhe Gao",
+          "Ke Ji",
+          "Xidong Wang",
+          "Xiang Wan",
+          "Benyou Wang"
+        ],
+        "summary": "  The field of medical diagnosis has undergone a significant transformation\nwith the advent of large language models (LLMs), yet the challenges of\ninterpretability within these models remain largely unaddressed. This study\nintroduces Chain-of-Diagnosis (CoD) to enhance the interpretability of\nLLM-based medical diagnostics. CoD transforms the diagnostic process into a\ndiagnostic chain that mirrors a physician's thought process, providing a\ntransparent reasoning pathway. Additionally, CoD outputs the disease confidence\ndistribution to ensure transparency in decision-making. This interpretability\nmakes model diagnostics controllable and aids in identifying critical symptoms\nfor inquiry through the entropy reduction of confidences. With CoD, we\ndeveloped DiagnosisGPT, capable of diagnosing 9604 diseases. Experimental\nresults demonstrate that DiagnosisGPT outperforms other LLMs on diagnostic\nbenchmarks. Moreover, DiagnosisGPT provides interpretability while ensuring\ncontrollability in diagnostic rigor.\n",
+        "comment": null,
+        "journalRef": null,
+        "doi": null,
+        "primaryCategory": "cs.CL",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "links": [
+          {
+            "href": "http://arxiv.org/abs/2407.13301v2",
+            "title": "",
+            "rel": "alternate",
+            "contentType": "text/html"
+          },
+          {
+            "href": "http://arxiv.org/pdf/2407.13301v2",
+            "title": "pdf",
+            "rel": "related",
+            "contentType": "application/pdf"
+          }
+        ],
+        "pdfUrl": "http://arxiv.org/pdf/2407.13301v2",
+        "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+        "paramCount": 0,
+        "finalResult": "文章《CoD, Towards an Interpretable Medical Agent using Chain of Diagnosis》提出了一种名为“诊断链”（Chain of Diagnosis, CoD）的新方法，旨在提升基于大语言模型（LLMs）的医疗诊断系统的可解释性与可控性。文章的核心方案概要如下：\n\n1. **问题背景与挑战**：\n   - 当前LLMs在自动诊断任务中存在两大问题：一是倾向于在未充分询问症状的情况下直接做出诊断（任意诊断），二是症状询问能力不足，导致诊断准确率难以提升。\n   - 缺乏可解释性使得模型决策过程不透明，难以确保其符合医学伦理和分析标准。\n\n2. **CoD方法设计**：\n   - CoD通过将诊断过程转化为一个透明的“诊断链”，模拟医生的思维过程，包含五个步骤：症状抽象、候选疾病召回、诊断推理、置信度评估和决策制定。\n   - 引入疾病置信度分布，使模型决策基于置信度阈值（τ），从而实现可控性。高置信度表示模型对某疾病的诊断更有把握。\n   - 通过熵减少机制优化症状询问策略，选择能最大程度降低诊断不确定性的症状进行询问，提高诊断效率。\n\n3. **训练数据构建**：\n   - 为避免患者隐私问题，文章提出从在线疾病百科全书合成患者病例数据，构建包含9,604种疾病的数据库，并生成48,020个合成病例用于训练。\n   - 使用GPT-4生成结构化病例数据，确保数据多样性和可靠性。\n\n4. **模型实现与实验**：\n   - 基于CoD方法，开发了诊断模型DiagnosisGPT，支持诊断9,604种疾病。\n   - 实验结果表明，DiagnosisGPT在多个诊断基准测试中优于其他LLMs，且通过调整置信度阈值（τ），可以在诊断准确率和询问轮次之间实现可控权衡。\n   - 在DxBench基准测试中，DiagnosisGPT在τ=0.6时达到最高准确率（64.5%），且置信度与准确率高度一致，验证了其可靠性。\n\n5. **可解释性与可控性**：\n   - CoD通过诊断链提供透明的推理路径，帮助医生理解模型决策过程。\n   - 置信度分布和熵减少机制使模型能够动态调整诊断策略，确保诊断过程的严谨性和高效性。\n\n6. **贡献与意义**：\n   - 提出CoD方法，增强LLMs在医疗诊断中的可解释性。\n   - 提供低成本、无隐私风险的合成数据构建方法，支持大规模疾病诊断模型训练。\n   - 开发DiagnosisGPT模型，推动医疗AI的发展，同时为医生提供辅助诊断工具，提升临床效率。\n\n总结：CoD方法通过透明的诊断链和置信度驱动的决策机制，显著提升了LLMs在医疗诊断中的可解释性、可控性和准确性，为医疗AI的进一步发展提供了新的解决方案。"
+      },
+      {
+        "entryId": "http://arxiv.org/abs/2406.18034v1",
+        "updated": "2024-06-26T03:08:24",
+        "published": "2024-06-26T03:08:24",
+        "title": "LLMs for Doctors: Leveraging Medical LLMs to Assist Doctors, Not Replace Them",
+        "authors": [
+          "Wenya Xie",
+          "Qingying Xiao",
+          "Yu Zheng",
+          "Xidong Wang",
+          "Junying Chen",
+          "Ke Ji",
+          "Anningzhe Gao",
+          "Xiang Wan",
+          "Feng Jiang",
+          "Benyou Wang"
+        ],
+        "summary": "  The recent success of Large Language Models (LLMs) has had a significant\nimpact on the healthcare field, providing patients with medical advice,\ndiagnostic information, and more. However, due to a lack of professional\nmedical knowledge, patients are easily misled by generated erroneous\ninformation from LLMs, which may result in serious medical problems. To address\nthis issue, we focus on tuning the LLMs to be medical assistants who\ncollaborate with more experienced doctors. We first conduct a two-stage survey\nby inspiration-feedback to gain a broad understanding of the real needs of\ndoctors for medical assistants. Based on this, we construct a Chinese medical\ndataset called DoctorFLAN to support the entire workflow of doctors, which\nincludes 92K Q\\&A samples from 22 tasks and 27 specialists. Moreover, we\nevaluate LLMs in doctor-oriented scenarios by constructing the\nDoctorFLAN-\\textit{test} containing 550 single-turn Q\\&A and DotaBench\ncontaining 74 multi-turn conversations. The evaluation results indicate that\nbeing a medical assistant still poses challenges for existing open-source\nmodels, but DoctorFLAN can help them significantly. It demonstrates that the\ndoctor-oriented dataset and benchmarks we construct can complement existing\npatient-oriented work and better promote medical LLMs research.\n",
+        "comment": null,
+        "journalRef": null,
+        "doi": null,
+        "primaryCategory": "cs.CL",
+        "categories": [
+          "cs.CL"
+        ],
+        "links": [
+          {
+            "href": "http://arxiv.org/abs/2406.18034v1",
+            "title": "",
+            "rel": "alternate",
+            "contentType": "text/html"
+          },
+          {
+            "href": "http://arxiv.org/pdf/2406.18034v1",
+            "title": "pdf",
+            "rel": "related",
+            "contentType": "application/pdf"
+          }
+        ],
+        "pdfUrl": "http://arxiv.org/pdf/2406.18034v1",
+        "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+        "paramCount": 0,
+        "finalResult": "文章《LLMs as for Doctors: Leveraging Medical LLMs to Assist Doctors, Not Replace Them》提出了一种新的医疗大语言模型（LLM）应用范式，即“LLMs for Doctors”，旨在将LLM作为医生的助手，而非替代医生。文章的核心方案概要如下：\n\n1. **问题背景与动机**：\n   - 当前医疗LLM主要面向患者提供在线问诊服务，但由于患者缺乏专业知识，容易被模型生成的错误信息误导，带来医疗风险。\n   - 为解决这一问题，文章提出将LLM重新定位为医生的助手，由医生监督和纠正模型输出，确保医疗安全。\n\n2. **医生需求调研**：\n   - 通过两阶段的启发式反馈调查，识别医生在日常工作中最需要LLM协助的任务，包括分诊、病例总结、药物查询和术前教育等。\n\n3. **数据集构建**：\n   - 构建了中文医疗数据集**DoctorFLAN**，涵盖医生工作流程中的22个任务和27个专科，包含约92K个问答样本。\n   - 开发了多轮对话评估基准**DotaBench**，用于评估LLM在真实医疗场景中的表现。\n\n4. **模型评估与结果**：\n   - 在DoctorFLAN-test和DotaBench上评估了现有医疗LLM和通用LLM，发现大多数现有模型在医生导向任务中表现不佳。\n   - 基于DoctorFLAN训练的模型**DotaGPT**显著优于其他模型，接近GPT-4和Claude-3的性能，证明了DoctorFLAN数据集的有效性。\n\n5. **任务优先级分析**：\n   - 分析了医生认为最有效的任务，如分诊、病例总结和术前教育，这些任务因重复性高、风险低或信息需求大，适合优先部署LLM助手。\n\n6. **贡献与意义**：\n   - 提出了“LLMs for Doctors”的新范式，填补了现有医疗LLM研究在医生助手角色上的空白。\n   - 构建了全面的训练数据集和评估基准，推动了医疗LLM在真实临床场景中的应用。\n\n文章强调，LLM作为医生助手的模式不仅更安全，还能有效提升医疗效率，未来应优先在低风险、高重复性任务中部署，并逐步扩展到更复杂的医疗场景。"
+      }
+    ],
+    "retrieve_results": {
+      "google_result": [
+        {
+          "entryId": "https://arxiv.org/abs/2403.12776",
+          "updated": null,
+          "published": "2403",
+          "title": "Automated data curation for robust language model fine-tuning",
+          "authors": [
+            "J Chen",
+            " J Mueller - arXiv preprint arXiv:2403.12776",
+            " 2024 - arxiv.org"
+          ],
+          "summary": "… , vague/incomplete instructions, data formatting problems, etc. These datasets are … fine-tuning dataset of inputoutput pairs {(xi,yi)n i=1}, we use BSDetector with the base pretrained LLM …",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": null,
+          "categories": null,
+          "links": null,
+          "pdfUrl": null,
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\") AND (\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 5,
+          "finalResult": null
+        },
+        {
+          "entryId": "https://www.sciencedirect.com/science/article/pii/S095183202400454X",
+          "updated": null,
+          "published": "2024",
+          "title": "Empirical study on fine-tuning pre-trained large language models for fault diagnosis of complex systems",
+          "authors": [
+            "S Zheng",
+            " K Pan",
+            " J Liu",
+            " Y Chen - Reliability Engineering & System Safety",
+            " 2024 - Elsevier"
+          ],
+          "summary": "… Additionally, qualitative and quantitative analysis is performed to investigate several aspects of the approach, such as the impact of dataset size, data normalization, missing values and …",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": null,
+          "categories": null,
+          "links": null,
+          "pdfUrl": null,
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\") AND (\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 5,
+          "finalResult": null
+        },
+        {
+          "entryId": "https://arxiv.org/abs/2410.12896",
+          "updated": null,
+          "published": "2024",
+          "title": "A survey on data synthesis and augmentation for large language models",
+          "authors": [
+            "K Wang",
+            " J Zhu",
+            " M Ren",
+            " Z Liu",
+            " S Li",
+            " Z Zhang… - arXiv preprint arXiv …",
+            " 2024 - arxiv.org"
+          ],
+          "summary": "… To capture the breadth of these efforts, we collected papers related to LLM-oriented data synthesis and augmentation by searching 考拉学术 using keywords such as \"data …",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": null,
+          "categories": null,
+          "links": null,
+          "pdfUrl": null,
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\") AND (\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 5,
+          "finalResult": null
+        },
+        {
+          "entryId": "https://link.springer.com/chapter/10.1007/978-3-031-72344-5_20",
+          "updated": null,
+          "published": "2024",
+          "title": "CSAFT: Continuous semantic augmentation fine-tuning for legal large language models",
+          "authors": [
+            "B Li",
+            " S Fan",
+            " J Huang - International Conference on Artificial Neural …",
+            " 2024 - Springer"
+          ],
+          "summary": "… Initially, we utilize LLM to generate k similar questions for q. When generating using LLM, we … It focuses on several key tasks, including data formatting, shuffling, and integrating the fine-…",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": null,
+          "categories": null,
+          "links": null,
+          "pdfUrl": null,
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\") AND (\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 5,
+          "finalResult": null
+        },
+        {
+          "entryId": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5036910",
+          "updated": null,
+          "published": "5036",
+          "title": "Turbofan Engine Remaining Useful Life Prediction Based on Sample Efficient Transfer Learning and Leveraging Large Language Model",
+          "authors": [
+            "Y Chen",
+            " C Liu - Available at SSRN 5036910 - papers.ssrn.com"
+          ],
+          "summary": "… data normalization and exponential smoothing techniques to process them. The processed … Based on these two scores, we constructed a fine-tuning dataset 𝒟sel, which consists of …",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": null,
+          "categories": null,
+          "links": null,
+          "pdfUrl": null,
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\") AND (\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 5,
+          "finalResult": null
+        }
+      ],
+      "baidu_result": [],
+      "arxiv_result": [
+        {
+          "entryId": "http://arxiv.org/abs/2303.06748v2",
+          "updated": "2023-12-25T05:31:28",
+          "published": "2023-03-12T20:51:26",
+          "title": "DTT: An Example-Driven Tabular Transformer for Joinability by Leveraging Large Language Models",
+          "authors": [
+            "Arash Dargahi Nobari",
+            "Davood Rafiei"
+          ],
+          "summary": "  Many organizations rely on data from government and third-party sources, and\nthose sources rarely follow the same data formatting. This introduces\nchallenges in integrating data from multiple sources or aligning external\nsources with internal databases. Commercial database systems do not offer\nadequate support for integrating data from heterogeneous sources, and manual\nintegration is both time-consuming and inefficient. State-of-the-art data\nintegration approaches that rely on similarity functions and textual\ntransformations often fail to handle challenging cases where multiple mappings\nare required, or the mappings go beyond simple textual transformations. In this\npaper, we study the potentials of deep neural models for transforming tables\nfor joinability. In particular, we cast the problem as a prediction task and\ndevelop a framework that leverages large deep-learning language models to\ntransform tabular data from a source formatting to a desired target\nrepresentation. Our framework can efficiently learn the patterns for mapping a\nsource formatting into an expected target using just a few examples, which can\nthen be used for tasks such as table joining, filling in missing values, and\nerror detection. Compared to state-of-the-art mapping and joining approaches,\nour framework delivers noticeably more accurate and scalable performance on\nboth real-world and synthetic datasets. Our experimental evaluation also shows\nthat the performance of the proposed framework using our fine-tuned model is at\npar or better than large language models such as GPT-3, despite the significant\ndifference in size, and that using large language models within our framework\nimproves their performance.\n",
+          "comment": "To appear in SIGMOD 2024",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.DB",
+          "categories": [
+            "cs.DB"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2303.06748v2",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2303.06748v2",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2303.06748v2",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2312.15696v1",
+          "updated": "2023-12-25T11:31:47",
+          "published": "2023-12-25T11:31:47",
+          "title": "EcomGPT-CT: Continual Pre-training of E-commerce Large Language Models with Semi-structured Data",
+          "authors": [
+            "Shirong Ma",
+            "Shen Huang",
+            "Shulin Huang",
+            "Xiaobin Wang",
+            "Yangning Li",
+            "Hai-Tao Zheng",
+            "Pengjun Xie",
+            "Fei Huang",
+            "Yong Jiang"
+          ],
+          "summary": "  Large Language Models (LLMs) pre-trained on massive corpora have exhibited\nremarkable performance on various NLP tasks. However, applying these models to\nspecific domains still poses significant challenges, such as lack of domain\nknowledge, limited capacity to leverage domain knowledge and inadequate\nadaptation to domain-specific data formats. Considering the exorbitant cost of\ntraining LLMs from scratch and the scarcity of annotated data within particular\ndomains, in this work, we focus on domain-specific continual pre-training of\nLLMs using E-commerce domain as an exemplar. Specifically, we explore the\nimpact of continual pre-training on LLMs employing unlabeled general and\nE-commercial corpora. Furthermore, we design a mixing strategy among different\ndata sources to better leverage E-commercial semi-structured data. We construct\nmultiple tasks to assess LLMs' few-shot In-context Learning ability and their\nzero-shot performance after instruction tuning in E-commerce domain.\nExperimental results demonstrate the effectiveness of continual pre-training of\nE-commerce LLMs and the efficacy of our devised data mixing strategy.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2312.15696v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2312.15696v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2312.15696v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\")",
+          "paramCount": 2,
+          "finalResult": "文章《EcomGPT-CT: Continual Pre-training of E-commerce Large Language Models with Semi-structured Data》提出了一种针对电商领域的大型语言模型（LLM）持续预训练方法，旨在解决通用LLM在特定领域（如电商）中缺乏领域知识、难以适应特定数据格式等问题。以下是文章方案的概要总结：\n\n1. **研究目标**：\n   - 通过持续预训练，将通用LLM适配到电商领域，提升其在电商任务中的表现。\n   - 探索如何有效利用电商领域的半结构化数据（如商品标题、属性、评论等）和通用文本数据进行模型训练。\n\n2. **核心方法**：\n   - **持续预训练框架**：在通用预训练模型（如BLOOM）基础上，使用电商领域和通用领域的未标注语料进行额外预训练。\n   - **数据混合策略**：设计了一种创新的数据混合方法，将来自不同数据源（如商品信息、评论、文章等）的半结构化数据通过产品ID关联，构建异构图并随机组合成训练样本，以增强模型对多源数据内在关联的学习能力。\n   - **数据平衡**：为避免模型遗忘通用知识，采用2:1的比例混合通用数据和电商数据，并在通用数据中保持中英文数据1:1的比例。\n\n3. **实验与评估**：\n   - **模型架构**：基于BLOOM模型（3B和7B参数版本）构建EcomGPT-CT系列模型。\n   - **评估基准**：\n     - **EcomICL**：评估模型在电商领域的少样本上下文学习能力，涵盖信息抽取、分类、生成等任务。\n     - **EcomSFT**：评估模型在指令微调后的零样本表现，包括域内和域外任务。\n     - **GeneralICL**：评估模型在通用NLP任务（如主题分类、阅读理解等）中的表现，确保其通用能力不被削弱。\n   - **实验结果**：\n     - 持续预训练显著提升了模型在电商任务中的表现，尤其是在依赖领域知识或特定数据格式的任务（如商品分类、标题生成）中。\n     - 数据混合策略相比独立采样更有效，能更好地利用半结构化数据，提升模型性能。\n     - 模型在通用NLP任务中的表现基本保持稳定，表明持续预训练未显著损害其通用能力。\n\n4. **贡献与意义**：\n   - 提供了电商领域LLM持续预训练的详细分析和实践方案。\n   - 提出了有效的数据混合策略，为处理半结构化数据提供了新思路。\n   - 构建了全面的评估基准，为未来电商领域LLM的研究提供了参考。\n\n5. **未来工作**：\n   - 探索更复杂的数据利用策略，进一步提升模型在特定领域的性能。\n   - 开发新的基准，更准确地评估未对齐基础模型在专业领域的能力。\n\n总结：本文通过持续预训练和创新的数据混合策略，成功将通用LLM适配到电商领域，在提升领域任务性能的同时保持了通用能力，为特定领域LLM的开发提供了有价值的参考。"
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2401.03729v3",
+          "updated": "2024-04-01T20:56:11",
+          "published": "2024-01-08T08:28:08",
+          "title": "The Butterfly Effect of Altering Prompts: How Small Changes and Jailbreaks Affect Large Language Model Performance",
+          "authors": [
+            "Abel Salinas",
+            "Fred Morstatter"
+          ],
+          "summary": "  Large Language Models (LLMs) are regularly being used to label data across\nmany domains and for myriad tasks. By simply asking the LLM for an answer, or\n``prompting,'' practitioners are able to use LLMs to quickly get a response for\nan arbitrary task. This prompting is done through a series of decisions by the\npractitioner, from simple wording of the prompt, to requesting the output in a\ncertain data format, to jailbreaking in the case of prompts that address more\nsensitive topics. In this work, we ask: do variations in the way a prompt is\nconstructed change the ultimate decision of the LLM? We answer this using a\nseries of prompt variations across a variety of text classification tasks. We\nfind that even the smallest of perturbations, such as adding a space at the end\nof a prompt, can cause the LLM to change its answer. Further, we find that\nrequesting responses in XML and commonly used jailbreaks can have cataclysmic\neffects on the data labeled by LLMs.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.AI"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2401.03729v3",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2401.03729v3",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2401.03729v3",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2306.04980v1",
+          "updated": "2023-06-08T07:10:39",
+          "published": "2023-06-08T07:10:39",
+          "title": "Assessing Phrase Break of ESL Speech with Pre-trained Language Models and Large Language Models",
+          "authors": [
+            "Zhiyi Wang",
+            "Shaoguang Mao",
+            "Wenshan Wu",
+            "Yan Xia",
+            "Yan Deng",
+            "Jonathan Tien"
+          ],
+          "summary": "  This work introduces approaches to assessing phrase breaks in ESL learners'\nspeech using pre-trained language models (PLMs) and large language models\n(LLMs). There are two tasks: overall assessment of phrase break for a speech\nclip and fine-grained assessment of every possible phrase break position. To\nleverage NLP models, speech input is first force-aligned with texts, and then\npre-processed into a token sequence, including words and phrase break\ninformation. To utilize PLMs, we propose a pre-training and fine-tuning\npipeline with the processed tokens. This process includes pre-training with a\nreplaced break token detection module and fine-tuning with text classification\nand sequence labeling. To employ LLMs, we design prompts for ChatGPT. The\nexperiments show that with the PLMs, the dependence on labeled training data\nhas been greatly reduced, and the performance has improved. Meanwhile, we\nverify that ChatGPT, a renowned LLM, has potential for further advancement in\nthis area.\n",
+          "comment": "Accepted by InterSpeech 2023. arXiv admin note: substantial text\n  overlap with arXiv:2210.16029",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.SD",
+            "eess.AS"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2306.04980v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2306.04980v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2306.04980v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2308.08747v5",
+          "updated": "2025-01-05T04:09",
+          "published": "2023-08-17T02:53:23",
+          "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+          "authors": [
+            "Yun Luo",
+            "Zhen Yang",
+            "Fandong Meng",
+            "Yafu Li",
+            "Jie Zhou",
+            "Yue Zhang"
+          ],
+          "summary": "  Catastrophic forgetting (CF) is a phenomenon that occurs in machine learning\nwhen a model forgets previously learned information while acquiring new\nknowledge for achieving a satisfactory performance in downstream tasks. As\nlarge language models (LLMs) have demonstrated remarkable performance, it is\nintriguing to investigate whether CF exists during the continual instruction\ntuning of LLMs. This study empirically evaluates the forgetting phenomenon in\nLLMs' knowledge during continual instruction tuning from the perspectives of\ndomain knowledge, reasoning, and reading comprehension. The experiments reveal\nthat catastrophic forgetting is generally observed in LLMs ranging from 1b to\n7b parameters. Surprisingly, as the model scale increases, the severity of\nforgetting intensifies in such a model sale range which may result from the\nmuch significant initial performance in the larger LLM. Comparing the\ndecoder-only model BLOOMZ with the encoder-decoder model mT0, BLOOMZ exhibits\nless forgetting and retains more knowledge. Interestingly, we also observe that\nLLMs can mitigate language biases, such as gender bias, during continual\nfine-tuning. Furthermore, our findings indicate that general instruction tuning\ncan help alleviate the forgetting phenomenon in LLMs during subsequent\nfine-tuning.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2308.08747v5",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2308.08747v5",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2308.08747v5",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": "文章《An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning》主要研究了大型语言模型（LLMs）在持续指令微调过程中出现的“灾难性遗忘”（Catastrophic Forgetting, CF）现象。以下是文章方案的概要总结：\n\n1. **研究背景与问题**：\n   - 灾难性遗忘是指模型在学习新任务时遗忘先前学到的知识，导致旧任务性能下降。\n   - 随着LLMs在实际应用中的广泛使用，持续微调特定任务可能导致模型遗忘其原有的通用知识，影响整体性能。\n\n2. **研究目标**：\n   - 探讨LLMs在持续指令微调过程中是否会发生灾难性遗忘。\n   - 分析模型规模、架构以及通用指令微调对遗忘现象的影响。\n   - 提出缓解遗忘现象的方法。\n\n3. **实验设计**：\n   - 选取多种LLMs（如BLOOMZ、mT0、LLAMA、ALPACA），在不同规模（1b至7b参数）下进行实验。\n   - 采用五个指令任务（文本简化、共情对话生成、问题生成、解释生成、标题生成）进行持续微调。\n   - 从领域知识、推理能力和阅读理解三个维度评估模型的遗忘程度，并考察模型偏见的变化。\n\n4. **主要发现**：\n   - **遗忘普遍存在**：所有实验模型在持续微调过程中均表现出不同程度的遗忘，尤其在阅读理解任务中遗忘最严重。\n   - **模型规模的影响**：随着模型规模增大（1b至7b），遗忘现象加剧，可能是因为大模型初始性能更强，微调时性能下降更显著。\n   - **模型架构的影响**：解码器-only架构（如BLOOMZ）相比编码器-解码器架构（如mT0）在持续微调中遗忘较少，表现更优。\n   - **通用指令微调的作用**：通用指令微调（如ALPACA对LLAMA的微调）有助于缓解后续特定任务微调中的遗忘现象。\n   - **偏见缓解**：持续微调过程中，模型的语言偏见（如性别、种族等）有所减轻。\n\n5. **缓解遗忘的方法**：\n   - 在持续微调中混合通用指令数据，可有效减轻遗忘现象。\n   - 通用指令微调为模型提供了更广泛的知识基础，有助于在后续任务中保留更多通用能力。\n\n6. **结论与展望**：\n   - 灾难性遗忘是LLMs持续微调中的普遍问题，需引起重视。\n   - 未来研究可探索更大规模模型（如70b以上）的遗忘现象，以及更有效的缓解方法。\n   - 实际应用中，开发者需警惕微调导致的知识遗忘，确保模型性能的稳定性和可靠性。\n\n文章通过实证研究为LLMs的持续学习提供了重要见解，并为缓解灾难性遗忘提供了可行方向。"
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2401.03129v1",
+          "updated": "2024-01-06T05:34:09",
+          "published": "2024-01-06T05:34:09",
+          "title": "Examining Forgetting in Continual Pre-training of Aligned Large Language Models",
+          "authors": [
+            "Chen-An Li",
+            "Hung-Yi Lee"
+          ],
+          "summary": "  Recent advances in Large Language Models (LLMs) have exhibited remarkable\nproficiency across various tasks. Given the potent applications of LLMs in\nnumerous fields, there has been a surge in LLM development. In developing LLMs,\na common practice involves continual pre-training on previously fine-tuned\nmodels. However, this can lead to catastrophic forgetting. In our work, we\ninvestigate the phenomenon of forgetting that occurs during continual\npre-training on an existing fine-tuned LLM. We evaluate the impact of\ncontinuous pre-training on the fine-tuned LLM across various dimensions,\nincluding output format, knowledge, and reliability. Experiment results\nhighlight the non-trivial challenge of addressing catastrophic forgetting\nduring continual pre-training, especially the repetition issue.\n",
+          "comment": "Work in progress",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2401.03129v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2401.03129v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2401.03129v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2103.15795v1",
+          "updated": "2021-03-29T17:43:56",
+          "published": "2021-03-29T17:43:56",
+          "title": "Physical model simulator-trained neural network for computational 3D phase imaging of multiple-scattering samples",
+          "authors": [
+            "Alex Matlock",
+            "Lei Tian"
+          ],
+          "summary": "  Recovering 3D phase features of complex, multiple-scattering biological\nsamples traditionally sacrifices computational efficiency and processing time\nfor physical model accuracy and reconstruction quality. This trade-off hinders\nthe rapid analysis of living, dynamic biological samples that are often of\ngreatest interest to biological research. Here, we overcome this bottleneck by\ncombining annular intensity diffraction tomography (aIDT) with an\napproximant-guided deep learning framework. Using a novel physics model\nsimulator-based learning strategy trained entirely on natural image datasets,\nwe show our network can robustly reconstruct complex 3D biological samples of\narbitrary size and structure. This approach highlights that large-scale\nmultiple-scattering models can be leveraged in place of acquiring experimental\ndatasets for achieving highly generalizable deep learning models. We devise a\nnew model-based data normalization pre-processing procedure for homogenizing\nthe sample contrast and achieving uniform prediction quality regardless of\nscattering strength. To achieve highly efficient training and prediction, we\nimplement a lightweight 2D network structure that utilizes a multi-channel\ninput for encoding the axial information. We demonstrate this framework's\ncapabilities on experimental measurements of epithelial buccal cells and\nCaenorhabditis elegans worms. We highlight the robustness of this approach by\nevaluating dynamic samples on a living worm video, and we emphasize our\napproach's generalizability by recovering algae samples evaluated with\ndifferent experimental setups. To assess the prediction quality, we develop a\nnovel quantitative evaluation metric and show that our predictions are\nconsistent with our experimental measurements and multiple-scattering physics.\n",
+          "comment": "16 Pages, 6 Figures",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "eess.IV",
+          "categories": [
+            "eess.IV",
+            "cs.LG",
+            "physics.comp-ph",
+            "q-bio.QM"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2103.15795v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2103.15795v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2103.15795v1",
+          "queryParam": "(\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\") AND (\"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2311.16206v1",
+          "updated": "2023-11-27T15:04:48",
+          "published": "2023-11-27T15:04:48",
+          "title": "Continual Instruction Tuning for Large Multimodal Models",
+          "authors": [
+            "Jinghan He",
+            "Haiyun Guo",
+            "Ming Tang",
+            "Jinqiao Wang"
+          ],
+          "summary": "  Instruction tuning is now a widely adopted approach to aligning large\nmultimodal models (LMMs) to follow human intent. It unifies the data format of\nvision-language tasks, enabling multi-task joint training. However,\nvision-language tasks are constantly being created in practice. Instead of\nalways re-training LMMs when new tasks arrive, continual learning offers\nflexibility for models to continually and efficiently exploit the evolving\ndata. This work aims to explore the following two questions: 1) Do LMMs still\nsuffer from catastrophic forgetting in continual instruction tuning? 2) Are the\nexisting three classes of continual learning methods still applicable to the\ncontinual instruction tuning of LMMs? An extensive study is conducted to\naddress the above questions. First, we establish the first benchmark in this\nsetting and reveal that catastrophic forgetting is still observed when\ncontinually instruction-tuning LMMs. However, the multi-task joint instruction\ntuning can facilitate the model's continual learning ability and mitigate\nforgetting. Second, we integrate and adapt classic continual learning methods\nto our context, demonstrating the efficacy of data replay and model expansion\nstrategies across diverse scenarios. In contrast, regularization-based methods\nonly perform well on models that have been jointly instruction-tuned on\nmultiple tasks. Third, we delve into the correlation and forgetting dynamics\nbetween vision-language task pairs and propose task-similarity-informed\nregularization and model expansion methods for continual instruction tuning of\nLMMs. Experimental results show that our approach consistently boosts the\nmodel's performance.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.LG",
+          "categories": [
+            "cs.LG",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2311.16206v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2311.16206v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2311.16206v1",
+          "queryParam": "(\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": "文章《Continual Instruction Tuning for Large Multimodal Models》探讨了在大型多模态模型（LMMs）中进行持续指令调优的问题，旨在解决模型在学习新任务时的“灾难性遗忘”现象。以下是文章方案的概要总结：\n\n1. **研究背景与动机**：\n   - 指令调优是使LMMs对齐人类意图的常用方法，但随着视觉-语言任务不断涌现，重新训练模型成本高昂。\n   - 本文探索LMMs在持续指令调优中是否仍存在灾难性遗忘，并评估现有持续学习方法在此场景下的适用性。\n\n2. **主要贡献**：\n   - **建立首个LMMs持续指令调优基准**：通过两个基准（分别从预训练模型BLIP2和多任务指令调优模型InstructBLIP开始），揭示了LMMs在持续学习中仍存在灾难性遗忘，但多任务联合调优可缓解遗忘。\n   - **评估现有持续学习方法**：实验表明，数据回放和模型扩展方法在不同场景下均表现优异，而基于正则化的方法仅在初始多任务调优后有效。\n   - **引入任务相似性机制**：提出基于任务相似性的正则化和模型扩展方法，通过衡量任务间的图像、指令和输出相似性，优化参数重用和结构扩展，显著提升模型性能。\n\n3. **实验结果**：\n   - 在两个基准上，模型扩展方法（EProj）表现最佳，几乎无遗忘且性能最优。\n   - 任务相似性机制在正则化和模型扩展方法中均带来一致性能提升，尤其在控制模型参数增长和提高任务间迁移能力方面效果显著。\n\n4. **结论**：\n   - 多任务联合指令调优有助于提升LMMs的持续学习能力。\n   - 数据回放和模型扩展方法是解决灾难性遗忘的有效策略，而任务相似性机制进一步增强了这些方法的实用性。\n\n本文为LMMs的持续学习提供了系统性研究和实用方法，推动了该领域的发展。"
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2109.02572v3",
+          "updated": "2022-03-13T12:52:37",
+          "published": "2021-09-06T16:16:10",
+          "title": "Enhancing Natural Language Representation with Large-Scale Out-of-Domain Commonsense",
+          "authors": [
+            "Wanyun Cui",
+            "Xingran Chen"
+          ],
+          "summary": "  We study how to enhance text representation via textual commonsense. We point\nout that commonsense has the nature of domain discrepancy. Namely, commonsense\nhas different data formats and is domain-independent from the downstream task.\nThis nature brings challenges to introducing commonsense in general text\nunderstanding tasks. A typical method of introducing textual knowledge is\ncontinuing pre-training over the commonsense corpus. However, it will cause\ncatastrophic forgetting to the downstream task due to the domain discrepancy.\nIn addition, previous methods of directly using textual descriptions as extra\ninput information cannot apply to large-scale commonsense.\n  In this paper, we propose to use large-scale out-of-domain commonsense to\nenhance text representation. In order to effectively incorporate the\ncommonsense, we proposed OK-Transformer (\\underline{O}ut-of-domain\n\\underline{K}nowledge enhanced \\underline{Transformer}). OK-Transformer\neffectively integrates commonsense descriptions and enhances them to the target\ntext representation. In addition, OK-Transformer can adapt to the\nTransformer-based language models (e.g. BERT, RoBERTa) for free, without\npre-training on large-scale unsupervised corpora. We have verified the\neffectiveness of OK-Transformer in multiple applications such as commonsense\nreasoning, general text classification, and low-resource commonsense settings.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2109.02572v3",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2109.02572v3",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2109.02572v3",
+          "queryParam": "(\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2208.08367v2",
+          "updated": "2022-12-26T08:57:33",
+          "published": "2022-08-17T15:58:33",
+          "title": "Ask Question First for Enhancing Lifelong Language Learning",
+          "authors": [
+            "Han Wang",
+            "Ruiliu Fu",
+            "Xuejun Zhang",
+            "Jun Zhou",
+            "Qingwei Zhao"
+          ],
+          "summary": "  Lifelong language learning aims to stream learning NLP tasks while retaining\nknowledge of previous tasks. Previous works based on the language model and\nfollowing data-free constraint approaches have explored formatting all data as\n\"begin token (\\textit{B}) + context (\\textit{C}) + question (\\textit{Q}) +\nanswer (\\textit{A})\" for different tasks. However, they still suffer from\ncatastrophic forgetting and are exacerbated when the previous task's pseudo\ndata is insufficient for the following reasons: (1) The model has difficulty\ngenerating task-corresponding pseudo data, and (2) \\textit{A} is prone to error\nwhen \\textit{A} and \\textit{C} are separated by \\textit{Q} because the\ninformation of the \\textit{C} is diminished before generating \\textit{A}.\nTherefore, we propose the Ask Question First and Replay Question (AQF-RQ),\nincluding a novel data format \"\\textit{BQCA}\" and a new training task to train\npseudo questions of previous tasks. Experimental results demonstrate that\nAQF-RQ makes it easier for the model to generate more pseudo data that match\ncorresponding tasks, and is more robust to both sufficient and insufficient\npseudo-data when the task boundary is both clear and unclear. AQF-RQ can\nachieve only 0.36\\% lower performance than multi-task learning.\n",
+          "comment": "This paper has been accepted for publication at COLING 2022",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2208.08367v2",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2208.08367v2",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2208.08367v2",
+          "queryParam": "(\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2305.13142v1",
+          "updated": "2023-05-22T15:35:39",
+          "published": "2023-05-22T15:35:39",
+          "title": "Better Sampling of Negatives for Distantly Supervised Named Entity Recognition",
+          "authors": [
+            "Lu Xu",
+            "Lidong Bing",
+            "Wei Lu"
+          ],
+          "summary": "  Distantly supervised named entity recognition (DS-NER) has been proposed to\nexploit the automatically labeled training data instead of human annotations.\nThe distantly annotated datasets are often noisy and contain a considerable\nnumber of false negatives. The recent approach uses a weighted sampling\napproach to select a subset of negative samples for training. However, it\nrequires a good classifier to assign weights to the negative samples. In this\npaper, we propose a simple and straightforward approach for selecting the top\nnegative samples that have high similarities with all the positive samples for\ntraining. Our method achieves consistent performance improvements on four\ndistantly supervised NER datasets. Our analysis also shows that it is critical\nto differentiate the true negatives from the false negatives.\n",
+          "comment": "Accepted by ACL Findings 2023",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2305.13142v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2305.13142v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2305.13142v1",
+          "queryParam": "(\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2203.02135v1",
+          "updated": "2022-03-04T05:19:09",
+          "published": "2022-03-04T05:19:09",
+          "title": "Continual Few-shot Relation Learning via Embedding Space Regularization and Data Augmentation",
+          "authors": [
+            "Chengwei Qin",
+            "Shafiq Joty"
+          ],
+          "summary": "  Existing continual relation learning (CRL) methods rely on plenty of labeled\ntraining data for learning a new task, which can be hard to acquire in real\nscenario as getting large and representative labeled data is often expensive\nand time-consuming. It is therefore necessary for the model to learn novel\nrelational patterns with very few labeled data while avoiding catastrophic\nforgetting of previous task knowledge. In this paper, we formulate this\nchallenging yet practical problem as continual few-shot relation learning\n(CFRL). Based on the finding that learning for new emerging few-shot tasks\noften results in feature distributions that are incompatible with previous\ntasks' learned distributions, we propose a novel method based on embedding\nspace regularization and data augmentation. Our method generalizes to new\nfew-shot tasks and avoids catastrophic forgetting of previous tasks by\nenforcing extra constraints on the relational embeddings and by adding extra\n{relevant} data in a self-supervised manner. With extensive experiments we\ndemonstrate that our method can significantly outperform previous\nstate-of-the-art methods in CFRL task settings.\n",
+          "comment": "ACL 2022",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.LG"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2203.02135v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2203.02135v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2203.02135v1",
+          "queryParam": "(\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/1904.06268v1",
+          "updated": "2019-04-12T15:15:15",
+          "published": "2019-04-12T15:15:15",
+          "title": "ACE: Adapting to Changing Environments for Semantic Segmentation",
+          "authors": [
+            "Zuxuan Wu",
+            "Xin Wang",
+            "Joseph E. Gonzalez",
+            "Tom Goldstein",
+            "Larry S. Davis"
+          ],
+          "summary": "  Deep neural networks exhibit exceptional accuracy when they are trained and\ntested on the same data distributions. However, neural classifiers are often\nextremely brittle when confronted with domain shift---changes in the input\ndistribution that occur over time. We present ACE, a framework for semantic\nsegmentation that dynamically adapts to changing environments over the time. By\naligning the distribution of labeled training data from the original source\ndomain with the distribution of incoming data in a shifted domain, ACE\nsynthesizes labeled training data for environments as it sees them. This\nstylized data is then used to update a segmentation model so that it performs\nwell in new environments. To avoid forgetting knowledge from past environments,\nwe introduce a memory that stores feature statistics from previously seen\ndomains. These statistics can be used to replay images in any of the previously\nobserved domains, thus preventing catastrophic forgetting. In addition to\nstandard batch training using stochastic gradient decent (SGD), we also\nexperiment with fast adaptation methods based on adaptive meta-learning.\nExtensive experiments are conducted on two datasets from SYNTHIA, the results\ndemonstrate the effectiveness of the proposed approach when adapting to a\nnumber of tasks.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CV",
+          "categories": [
+            "cs.CV"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/1904.06268v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/1904.06268v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/1904.06268v1",
+          "queryParam": "(\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2305.06616v1",
+          "updated": "2023-05-11T07:25:47",
+          "published": "2023-05-11T07:25:47",
+          "title": "Serial Contrastive Knowledge Distillation for Continual Few-shot Relation Extraction",
+          "authors": [
+            "Xinyi Wang",
+            "Zitao Wang",
+            "Wei Hu"
+          ],
+          "summary": "  Continual few-shot relation extraction (RE) aims to continuously train a\nmodel for new relations with few labeled training data, of which the major\nchallenges are the catastrophic forgetting of old relations and the overfitting\ncaused by data sparsity. In this paper, we propose a new model, namely SCKD, to\naccomplish the continual few-shot RE task. Specifically, we design serial\nknowledge distillation to preserve the prior knowledge from previous models and\nconduct contrastive learning with pseudo samples to keep the representations of\nsamples in different relations sufficiently distinguishable. Our experiments on\ntwo benchmark datasets validate the effectiveness of SCKD for continual\nfew-shot RE and its superiority in knowledge transfer and memory utilization\nover state-of-the-art models.\n",
+          "comment": "Accepted in the Findings of ACL 2023",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2305.06616v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2305.06616v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2305.06616v1",
+          "queryParam": "(\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2310.04801v1",
+          "updated": "2023-10-07T13:40:41",
+          "published": "2023-10-07T13:40:41",
+          "title": "Parameterizing Context: Unleashing the Power of Parameter-Efficient Fine-Tuning and In-Context Tuning for Continual Table Semantic Parsing",
+          "authors": [
+            "Yongrui Chen",
+            "Shenyu Zhang",
+            "Guilin Qi",
+            "Xinnan Guo"
+          ],
+          "summary": "  Continual table semantic parsing aims to train a parser on a sequence of\ntasks, where each task requires the parser to translate natural language into\nSQL based on task-specific tables but only offers limited training examples.\nConventional methods tend to suffer from overfitting with limited supervision,\nas well as catastrophic forgetting due to parameter updates. Despite recent\nadvancements that partially alleviate these issues through semi-supervised data\naugmentation and retention of a few past examples, the performance is still\nlimited by the volume of unsupervised data and stored examples. To overcome\nthese challenges, this paper introduces a novel method integrating\n\\textit{parameter-efficient fine-tuning} (PEFT) and \\textit{in-context tuning}\n(ICT) for training a continual table semantic parser. Initially, we present a\ntask-adaptive PEFT framework capable of fully circumventing catastrophic\nforgetting, which is achieved by freezing the pre-trained model backbone and\nfine-tuning small-scale prompts. Building on this, we propose a teacher-student\nframework-based solution. The teacher addresses the few-shot problem using ICT,\nwhich procures contextual information by demonstrating a few training examples.\nIn turn, the student leverages the proposed PEFT framework to learn from the\nteacher's output distribution, and subsequently compresses and saves the\ncontextual information to the prompts, eliminating the need to store any\ntraining examples. Experimental evaluations on two benchmarks affirm the\nsuperiority of our method over prevalent few-shot and continual learning\nbaselines across various metrics.\n",
+          "comment": "Accepted by NeurIPS-2023 (Poster)",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2310.04801v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2310.04801v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2310.04801v1",
+          "queryParam": "(\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": "文章提出了一种新颖的方法，用于解决持续表语义解析（Continual Table Semantic Parsing, TSP）中的两个核心挑战：**小样本学习问题**和**灾难性遗忘**。该方法结合了**参数高效微调（PEFT）**和**上下文调优（ICT）**，通过教师-学生框架实现上下文信息的压缩与保存，从而在不存储历史训练样本的情况下，提升模型在持续任务流中的性能。\n\n### 方案概要：\n1. **参数高效微调（PEFT）框架**：\n   - 冻结预训练模型（如T5）的主干参数，仅微调少量任务特定的提示嵌入（prompt embeddings），从而避免灾难性遗忘。\n   - 在初始任务中对模型进行适应性微调，为后续任务提供良好的初始化。\n\n2. **教师-学生框架**：\n   - **教师模型**：利用上下文调优（ICT），通过从训练集中提取语义相似的示例作为上下文演示，增强模型在小样本数据上的泛化能力。\n   - **学生模型**：基于PEFT框架，学习教师模型的输出分布，并将上下文信息压缩到提示嵌入中，从而在推理阶段无需依赖历史示例即可复现性能。\n\n3. **上下文信息压缩**：\n   - 通过最小化教师模型和学生模型输出分布之间的KL散度，将教师模型从上下文演示中学习到的知识压缩到学生模型的提示嵌入中。\n   - 这种方法消除了对历史数据的依赖，同时保留了上下文信息，适用于数据隐私敏感的场景。\n\n4. **实验验证**：\n   - 在两个基准数据集（Spider-Stream和Combined-Stream）上进行实验，结果表明该方法在多个指标上均优于现有的小样本学习和持续学习基线，达到了最先进的性能。\n\n### 主要贡献：\n- 提出了一种任务自适应的参数高效持续表语义解析框架，仅需微调0.05%的参数即可完全避免灾难性遗忘。\n- 首次将PEFT与ICT结合，通过教师-学生框架解决小样本学习和灾难性遗忘问题。\n- 构建了两个任务流数据集，并通过大量实验验证了方法的有效性。\n\n该方法在持续学习场景中具有广泛的应用潜力，特别是在数据隐私和时效性要求较高的领域（如医疗、金融等）。"
+        },
+        {
+          "entryId": "http://arxiv.org/abs/1912.01238v3",
+          "updated": "2021-06-19T06:22:47",
+          "published": "2019-12-03T08:17:46",
+          "title": "Overcoming Catastrophic Forgetting by Generative Regularization",
+          "authors": [
+            "Patrick H. Chen",
+            "Wei Wei",
+            "Cho-jui Hsieh",
+            "Bo Dai"
+          ],
+          "summary": "  In this paper, we propose a new method to overcome catastrophic forgetting by\nadding generative regularization to Bayesian inference framework. Bayesian\nmethod provides a general framework for continual learning. We could further\nconstruct a generative regularization term for all given classification models\nby leveraging energy-based models and Langevin-dynamic sampling to enrich the\nfeatures learned in each task. By combining discriminative and generative loss\ntogether, we empirically show that the proposed method outperforms\nstate-of-the-art methods on a variety of tasks, avoiding catastrophic\nforgetting in continual learning. In particular, the proposed method\noutperforms baseline methods over 15% on the Fashion-MNIST dataset and 10% on\nthe CUB dataset\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.LG",
+          "categories": [
+            "cs.LG",
+            "stat.ML"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/1912.01238v3",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/1912.01238v3",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/1912.01238v3",
+          "queryParam": "(\"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/1909.03742v2",
+          "updated": "2020-02-11T14:24:29",
+          "published": "2019-09-09T10:16:47",
+          "title": "Efficient Continual Learning in Neural Networks with Embedding Regularization",
+          "authors": [
+            "Jary Pomponi",
+            "Simone Scardapane",
+            "Vincenzo Lomonaco",
+            "Aurelio Uncini"
+          ],
+          "summary": "  Continual learning of deep neural networks is a key requirement for scaling\nthem up to more complex applicative scenarios and for achieving real lifelong\nlearning of these architectures. Previous approaches to the problem have\nconsidered either the progressive increase in the size of the networks, or have\ntried to regularize the network behavior to equalize it with respect to\npreviously observed tasks. In the latter case, it is essential to understand\nwhat type of information best represents this past behavior. Common techniques\ninclude regularizing the past outputs, gradients, or individual weights. In\nthis work, we propose a new, relatively simple and efficient method to perform\ncontinual learning by regularizing instead the network internal embeddings. To\nmake the approach scalable, we also propose a dynamic sampling strategy to\nreduce the memory footprint of the required external storage. We show that our\nmethod performs favorably with respect to state-of-the-art approaches in the\nliterature, while requiring significantly less space in memory and\ncomputational time. In addition, inspired inspired by to recent works, we\nevaluate the impact of selecting a more flexible model for the activation\nfunctions inside the network, evaluating the impact of catastrophic forgetting\non the activation functions themselves.\n",
+          "comment": null,
+          "journalRef": "Neurocomputing, 397, pp. 139-148, 2020",
+          "doi": "10.1016/j.neucom.2020.01.093",
+          "primaryCategory": "cs.LG",
+          "categories": [
+            "cs.LG",
+            "cs.NE",
+            "stat.ML"
+          ],
+          "links": [
+            {
+              "href": "http://dx.doi.org/10.1016/j.neucom.2020.01.093",
+              "title": "doi",
+              "rel": "related",
+              "contentType": ""
+            },
+            {
+              "href": "http://arxiv.org/abs/1909.03742v2",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/1909.03742v2",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/1909.03742v2",
+          "queryParam": "(\"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2203.03181v1",
+          "updated": "2022-03-07T07:27:02",
+          "published": "2022-03-07T07:27:02",
+          "title": "Dynamic Template Selection Through Change Detection for Adaptive Siamese Tracking",
+          "authors": [
+            "Madhu Kiran",
+            "Le Thanh Nguyen-Meidine",
+            "Rajat Sahay",
+            "Rafael Menelau Oliveira E Cruz",
+            "Louis-Antoine Blais-Morin",
+            "Eric Granger"
+          ],
+          "summary": "  Deep Siamese trackers have recently gained much attention in recent years\nsince they can track visual objects at high speeds. Additionally, adaptive\ntracking methods, where target samples collected by the tracker are employed\nfor online learning, have achieved state-of-the-art accuracy. However, single\nobject tracking (SOT) remains a challenging task in real-world application due\nto changes and deformations in a target object's appearance. Learning on all\nthe collected samples may lead to catastrophic forgetting, and thereby corrupt\nthe tracking model.\n  In this paper, SOT is formulated as an online incremental learning problem. A\nnew method is proposed for dynamic sample selection and memory replay,\npreventing template corruption. In particular, we propose a change detection\nmechanism to detect gradual changes in object appearance and select the\ncorresponding samples for online adaption. In addition, an entropy-based sample\nselection strategy is introduced to maintain a diversified auxiliary buffer for\nmemory replay. Our proposed method can be integrated into any object tracking\nalgorithm that leverages online learning for model adaptation.\n  Extensive experiments conducted on the OTB-100, LaSOT, UAV123, and\nTrackingNet datasets highlight the cost-effectiveness of our method, along with\nthe contribution of its key components. Results indicate that integrating our\nproposed method into state-of-art adaptive Siamese trackers can increase the\npotential benefits of a template update strategy, and significantly improve\nperformance.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CV",
+          "categories": [
+            "cs.CV"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2203.03181v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2203.03181v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2203.03181v1",
+          "queryParam": "(\"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 2,
+          "finalResult": null
+        }
+      ],
+      "metaso_result": []
+    },
+    "keywordTop5Result": [
+      {
+        "entryId": "http://arxiv.org/abs/2303.06748v2",
+        "updated": "2023-12-25T05:31:28",
+        "published": "2023-03-12T20:51:26",
+        "title": "DTT: An Example-Driven Tabular Transformer for Joinability by Leveraging Large Language Models",
+        "authors": [
+          "Arash Dargahi Nobari",
+          "Davood Rafiei"
+        ],
+        "summary": "  Many organizations rely on data from government and third-party sources, and\nthose sources rarely follow the same data formatting. This introduces\nchallenges in integrating data from multiple sources or aligning external\nsources with internal databases. Commercial database systems do not offer\nadequate support for integrating data from heterogeneous sources, and manual\nintegration is both time-consuming and inefficient. State-of-the-art data\nintegration approaches that rely on similarity functions and textual\ntransformations often fail to handle challenging cases where multiple mappings\nare required, or the mappings go beyond simple textual transformations. In this\npaper, we study the potentials of deep neural models for transforming tables\nfor joinability. In particular, we cast the problem as a prediction task and\ndevelop a framework that leverages large deep-learning language models to\ntransform tabular data from a source formatting to a desired target\nrepresentation. Our framework can efficiently learn the patterns for mapping a\nsource formatting into an expected target using just a few examples, which can\nthen be used for tasks such as table joining, filling in missing values, and\nerror detection. Compared to state-of-the-art mapping and joining approaches,\nour framework delivers noticeably more accurate and scalable performance on\nboth real-world and synthetic datasets. Our experimental evaluation also shows\nthat the performance of the proposed framework using our fine-tuned model is at\npar or better than large language models such as GPT-3, despite the significant\ndifference in size, and that using large language models within our framework\nimproves their performance.\n",
+        "comment": "To appear in SIGMOD 2024",
+        "journalRef": null,
+        "doi": null,
+        "primaryCategory": "cs.DB",
+        "categories": [
+          "cs.DB"
+        ],
+        "links": [
+          {
+            "href": "http://arxiv.org/abs/2303.06748v2",
+            "title": "",
+            "rel": "alternate",
+            "contentType": "text/html"
+          },
+          {
+            "href": "http://arxiv.org/pdf/2303.06748v2",
+            "title": "pdf",
+            "rel": "related",
+            "contentType": "application/pdf"
+          }
+        ],
+        "pdfUrl": "http://arxiv.org/pdf/2303.06748v2",
+        "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\")",
+        "paramCount": 2,
+        "finalResult": null
+      },
+      {
+        "entryId": "http://arxiv.org/abs/2312.15696v1",
+        "updated": "2023-12-25T11:31:47",
+        "published": "2023-12-25T11:31:47",
+        "title": "EcomGPT-CT: Continual Pre-training of E-commerce Large Language Models with Semi-structured Data",
+        "authors": [
+          "Shirong Ma",
+          "Shen Huang",
+          "Shulin Huang",
+          "Xiaobin Wang",
+          "Yangning Li",
+          "Hai-Tao Zheng",
+          "Pengjun Xie",
+          "Fei Huang",
+          "Yong Jiang"
+        ],
+        "summary": "  Large Language Models (LLMs) pre-trained on massive corpora have exhibited\nremarkable performance on various NLP tasks. However, applying these models to\nspecific domains still poses significant challenges, such as lack of domain\nknowledge, limited capacity to leverage domain knowledge and inadequate\nadaptation to domain-specific data formats. Considering the exorbitant cost of\ntraining LLMs from scratch and the scarcity of annotated data within particular\ndomains, in this work, we focus on domain-specific continual pre-training of\nLLMs using E-commerce domain as an exemplar. Specifically, we explore the\nimpact of continual pre-training on LLMs employing unlabeled general and\nE-commercial corpora. Furthermore, we design a mixing strategy among different\ndata sources to better leverage E-commercial semi-structured data. We construct\nmultiple tasks to assess LLMs' few-shot In-context Learning ability and their\nzero-shot performance after instruction tuning in E-commerce domain.\nExperimental results demonstrate the effectiveness of continual pre-training of\nE-commerce LLMs and the efficacy of our devised data mixing strategy.\n",
+        "comment": null,
+        "journalRef": null,
+        "doi": null,
+        "primaryCategory": "cs.CL",
+        "categories": [
+          "cs.CL"
+        ],
+        "links": [
+          {
+            "href": "http://arxiv.org/abs/2312.15696v1",
+            "title": "",
+            "rel": "alternate",
+            "contentType": "text/html"
+          },
+          {
+            "href": "http://arxiv.org/pdf/2312.15696v1",
+            "title": "pdf",
+            "rel": "related",
+            "contentType": "application/pdf"
+          }
+        ],
+        "pdfUrl": "http://arxiv.org/pdf/2312.15696v1",
+        "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\")",
+        "paramCount": 2,
+        "finalResult": "文章《EcomGPT-CT: Continual Pre-training of E-commerce Large Language Models with Semi-structured Data》提出了一种针对电商领域的大型语言模型（LLM）持续预训练方法，旨在解决通用LLM在特定领域（如电商）中缺乏领域知识、难以适应特定数据格式等问题。以下是文章方案的概要总结：\n\n1. **研究目标**：\n   - 通过持续预训练，将通用LLM适配到电商领域，提升其在电商任务中的表现。\n   - 探索如何有效利用电商领域的半结构化数据（如商品标题、属性、评论等）和通用文本数据进行模型训练。\n\n2. **核心方法**：\n   - **持续预训练框架**：在通用预训练模型（如BLOOM）基础上，使用电商领域和通用领域的未标注语料进行额外预训练。\n   - **数据混合策略**：设计了一种创新的数据混合方法，将来自不同数据源（如商品信息、评论、文章等）的半结构化数据通过产品ID关联，构建异构图并随机组合成训练样本，以增强模型对多源数据内在关联的学习能力。\n   - **数据平衡**：为避免模型遗忘通用知识，采用2:1的比例混合通用数据和电商数据，并在通用数据中保持中英文数据1:1的比例。\n\n3. **实验与评估**：\n   - **模型架构**：基于BLOOM模型（3B和7B参数版本）构建EcomGPT-CT系列模型。\n   - **评估基准**：\n     - **EcomICL**：评估模型在电商领域的少样本上下文学习能力，涵盖信息抽取、分类、生成等任务。\n     - **EcomSFT**：评估模型在指令微调后的零样本表现，包括域内和域外任务。\n     - **GeneralICL**：评估模型在通用NLP任务（如主题分类、阅读理解等）中的表现，确保其通用能力不被削弱。\n   - **实验结果**：\n     - 持续预训练显著提升了模型在电商任务中的表现，尤其是在依赖领域知识或特定数据格式的任务（如商品分类、标题生成）中。\n     - 数据混合策略相比独立采样更有效，能更好地利用半结构化数据，提升模型性能。\n     - 模型在通用NLP任务中的表现基本保持稳定，表明持续预训练未显著损害其通用能力。\n\n4. **贡献与意义**：\n   - 提供了电商领域LLM持续预训练的详细分析和实践方案。\n   - 提出了有效的数据混合策略，为处理半结构化数据提供了新思路。\n   - 构建了全面的评估基准，为未来电商领域LLM的研究提供了参考。\n\n5. **未来工作**：\n   - 探索更复杂的数据利用策略，进一步提升模型在特定领域的性能。\n   - 开发新的基准，更准确地评估未对齐基础模型在专业领域的能力。\n\n总结：本文通过持续预训练和创新的数据混合策略，成功将通用LLM适配到电商领域，在提升领域任务性能的同时保持了通用能力，为特定领域LLM的开发提供了有价值的参考。"
+      },
+      {
+        "entryId": "http://arxiv.org/abs/2310.04801v1",
+        "updated": "2023-10-07T13:40:41",
+        "published": "2023-10-07T13:40:41",
+        "title": "Parameterizing Context: Unleashing the Power of Parameter-Efficient Fine-Tuning and In-Context Tuning for Continual Table Semantic Parsing",
+        "authors": [
+          "Yongrui Chen",
+          "Shenyu Zhang",
+          "Guilin Qi",
+          "Xinnan Guo"
+        ],
+        "summary": "  Continual table semantic parsing aims to train a parser on a sequence of\ntasks, where each task requires the parser to translate natural language into\nSQL based on task-specific tables but only offers limited training examples.\nConventional methods tend to suffer from overfitting with limited supervision,\nas well as catastrophic forgetting due to parameter updates. Despite recent\nadvancements that partially alleviate these issues through semi-supervised data\naugmentation and retention of a few past examples, the performance is still\nlimited by the volume of unsupervised data and stored examples. To overcome\nthese challenges, this paper introduces a novel method integrating\n\\textit{parameter-efficient fine-tuning} (PEFT) and \\textit{in-context tuning}\n(ICT) for training a continual table semantic parser. Initially, we present a\ntask-adaptive PEFT framework capable of fully circumventing catastrophic\nforgetting, which is achieved by freezing the pre-trained model backbone and\nfine-tuning small-scale prompts. Building on this, we propose a teacher-student\nframework-based solution. The teacher addresses the few-shot problem using ICT,\nwhich procures contextual information by demonstrating a few training examples.\nIn turn, the student leverages the proposed PEFT framework to learn from the\nteacher's output distribution, and subsequently compresses and saves the\ncontextual information to the prompts, eliminating the need to store any\ntraining examples. Experimental evaluations on two benchmarks affirm the\nsuperiority of our method over prevalent few-shot and continual learning\nbaselines across various metrics.\n",
+        "comment": "Accepted by NeurIPS-2023 (Poster)",
+        "journalRef": null,
+        "doi": null,
+        "primaryCategory": "cs.CL",
+        "categories": [
+          "cs.CL"
+        ],
+        "links": [
+          {
+            "href": "http://arxiv.org/abs/2310.04801v1",
+            "title": "",
+            "rel": "alternate",
+            "contentType": "text/html"
+          },
+          {
+            "href": "http://arxiv.org/pdf/2310.04801v1",
+            "title": "pdf",
+            "rel": "related",
+            "contentType": "application/pdf"
+          }
+        ],
+        "pdfUrl": "http://arxiv.org/pdf/2310.04801v1",
+        "queryParam": "(\"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+        "paramCount": 2,
+        "finalResult": "文章提出了一种新颖的方法，用于解决持续表语义解析（Continual Table Semantic Parsing, TSP）中的两个核心挑战：**小样本学习问题**和**灾难性遗忘**。该方法结合了**参数高效微调（PEFT）**和**上下文调优（ICT）**，通过教师-学生框架实现上下文信息的压缩与保存，从而在不存储历史训练样本的情况下，提升模型在持续任务流中的性能。\n\n### 方案概要：\n1. **参数高效微调（PEFT）框架**：\n   - 冻结预训练模型（如T5）的主干参数，仅微调少量任务特定的提示嵌入（prompt embeddings），从而避免灾难性遗忘。\n   - 在初始任务中对模型进行适应性微调，为后续任务提供良好的初始化。\n\n2. **教师-学生框架**：\n   - **教师模型**：利用上下文调优（ICT），通过从训练集中提取语义相似的示例作为上下文演示，增强模型在小样本数据上的泛化能力。\n   - **学生模型**：基于PEFT框架，学习教师模型的输出分布，并将上下文信息压缩到提示嵌入中，从而在推理阶段无需依赖历史示例即可复现性能。\n\n3. **上下文信息压缩**：\n   - 通过最小化教师模型和学生模型输出分布之间的KL散度，将教师模型从上下文演示中学习到的知识压缩到学生模型的提示嵌入中。\n   - 这种方法消除了对历史数据的依赖，同时保留了上下文信息，适用于数据隐私敏感的场景。\n\n4. **实验验证**：\n   - 在两个基准数据集（Spider-Stream和Combined-Stream）上进行实验，结果表明该方法在多个指标上均优于现有的小样本学习和持续学习基线，达到了最先进的性能。\n\n### 主要贡献：\n- 提出了一种任务自适应的参数高效持续表语义解析框架，仅需微调0.05%的参数即可完全避免灾难性遗忘。\n- 首次将PEFT与ICT结合，通过教师-学生框架解决小样本学习和灾难性遗忘问题。\n- 构建了两个任务流数据集，并通过大量实验验证了方法的有效性。\n\n该方法在持续学习场景中具有广泛的应用潜力，特别是在数据隐私和时效性要求较高的领域（如医疗、金融等）。"
+      },
+      {
+        "entryId": "http://arxiv.org/abs/2311.16206v1",
+        "updated": "2023-11-27T15:04:48",
+        "published": "2023-11-27T15:04:48",
+        "title": "Continual Instruction Tuning for Large Multimodal Models",
+        "authors": [
+          "Jinghan He",
+          "Haiyun Guo",
+          "Ming Tang",
+          "Jinqiao Wang"
+        ],
+        "summary": "  Instruction tuning is now a widely adopted approach to aligning large\nmultimodal models (LMMs) to follow human intent. It unifies the data format of\nvision-language tasks, enabling multi-task joint training. However,\nvision-language tasks are constantly being created in practice. Instead of\nalways re-training LMMs when new tasks arrive, continual learning offers\nflexibility for models to continually and efficiently exploit the evolving\ndata. This work aims to explore the following two questions: 1) Do LMMs still\nsuffer from catastrophic forgetting in continual instruction tuning? 2) Are the\nexisting three classes of continual learning methods still applicable to the\ncontinual instruction tuning of LMMs? An extensive study is conducted to\naddress the above questions. First, we establish the first benchmark in this\nsetting and reveal that catastrophic forgetting is still observed when\ncontinually instruction-tuning LMMs. However, the multi-task joint instruction\ntuning can facilitate the model's continual learning ability and mitigate\nforgetting. Second, we integrate and adapt classic continual learning methods\nto our context, demonstrating the efficacy of data replay and model expansion\nstrategies across diverse scenarios. In contrast, regularization-based methods\nonly perform well on models that have been jointly instruction-tuned on\nmultiple tasks. Third, we delve into the correlation and forgetting dynamics\nbetween vision-language task pairs and propose task-similarity-informed\nregularization and model expansion methods for continual instruction tuning of\nLMMs. Experimental results show that our approach consistently boosts the\nmodel's performance.\n",
+        "comment": null,
+        "journalRef": null,
+        "doi": null,
+        "primaryCategory": "cs.LG",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "links": [
+          {
+            "href": "http://arxiv.org/abs/2311.16206v1",
+            "title": "",
+            "rel": "alternate",
+            "contentType": "text/html"
+          },
+          {
+            "href": "http://arxiv.org/pdf/2311.16206v1",
+            "title": "pdf",
+            "rel": "related",
+            "contentType": "application/pdf"
+          }
+        ],
+        "pdfUrl": "http://arxiv.org/pdf/2311.16206v1",
+        "queryParam": "(\"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+        "paramCount": 2,
+        "finalResult": "文章《Continual Instruction Tuning for Large Multimodal Models》探讨了在大型多模态模型（LMMs）中进行持续指令调优的问题，旨在解决模型在学习新任务时的“灾难性遗忘”现象。以下是文章方案的概要总结：\n\n1. **研究背景与动机**：\n   - 指令调优是使LMMs对齐人类意图的常用方法，但随着视觉-语言任务不断涌现，重新训练模型成本高昂。\n   - 本文探索LMMs在持续指令调优中是否仍存在灾难性遗忘，并评估现有持续学习方法在此场景下的适用性。\n\n2. **主要贡献**：\n   - **建立首个LMMs持续指令调优基准**：通过两个基准（分别从预训练模型BLIP2和多任务指令调优模型InstructBLIP开始），揭示了LMMs在持续学习中仍存在灾难性遗忘，但多任务联合调优可缓解遗忘。\n   - **评估现有持续学习方法**：实验表明，数据回放和模型扩展方法在不同场景下均表现优异，而基于正则化的方法仅在初始多任务调优后有效。\n   - **引入任务相似性机制**：提出基于任务相似性的正则化和模型扩展方法，通过衡量任务间的图像、指令和输出相似性，优化参数重用和结构扩展，显著提升模型性能。\n\n3. **实验结果**：\n   - 在两个基准上，模型扩展方法（EProj）表现最佳，几乎无遗忘且性能最优。\n   - 任务相似性机制在正则化和模型扩展方法中均带来一致性能提升，尤其在控制模型参数增长和提高任务间迁移能力方面效果显著。\n\n4. **结论**：\n   - 多任务联合指令调优有助于提升LMMs的持续学习能力。\n   - 数据回放和模型扩展方法是解决灾难性遗忘的有效策略，而任务相似性机制进一步增强了这些方法的实用性。\n\n本文为LMMs的持续学习提供了系统性研究和实用方法，推动了该领域的发展。"
+      },
+      {
+        "entryId": "http://arxiv.org/abs/2308.08747v5",
+        "updated": "2025-01-05T04:09",
+        "published": "2023-08-17T02:53:23",
+        "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+        "authors": [
+          "Yun Luo",
+          "Zhen Yang",
+          "Fandong Meng",
+          "Yafu Li",
+          "Jie Zhou",
+          "Yue Zhang"
+        ],
+        "summary": "  Catastrophic forgetting (CF) is a phenomenon that occurs in machine learning\nwhen a model forgets previously learned information while acquiring new\nknowledge for achieving a satisfactory performance in downstream tasks. As\nlarge language models (LLMs) have demonstrated remarkable performance, it is\nintriguing to investigate whether CF exists during the continual instruction\ntuning of LLMs. This study empirically evaluates the forgetting phenomenon in\nLLMs' knowledge during continual instruction tuning from the perspectives of\ndomain knowledge, reasoning, and reading comprehension. The experiments reveal\nthat catastrophic forgetting is generally observed in LLMs ranging from 1b to\n7b parameters. Surprisingly, as the model scale increases, the severity of\nforgetting intensifies in such a model sale range which may result from the\nmuch significant initial performance in the larger LLM. Comparing the\ndecoder-only model BLOOMZ with the encoder-decoder model mT0, BLOOMZ exhibits\nless forgetting and retains more knowledge. Interestingly, we also observe that\nLLMs can mitigate language biases, such as gender bias, during continual\nfine-tuning. Furthermore, our findings indicate that general instruction tuning\ncan help alleviate the forgetting phenomenon in LLMs during subsequent\nfine-tuning.\n",
+        "comment": null,
+        "journalRef": null,
+        "doi": null,
+        "primaryCategory": "cs.CL",
+        "categories": [
+          "cs.CL"
+        ],
+        "links": [
+          {
+            "href": "http://arxiv.org/abs/2308.08747v5",
+            "title": "",
+            "rel": "alternate",
+            "contentType": "text/html"
+          },
+          {
+            "href": "http://arxiv.org/pdf/2308.08747v5",
+            "title": "pdf",
+            "rel": "related",
+            "contentType": "application/pdf"
+          }
+        ],
+        "pdfUrl": "http://arxiv.org/pdf/2308.08747v5",
+        "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\") AND (\"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+        "paramCount": 2,
+        "finalResult": "文章《An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning》主要研究了大型语言模型（LLMs）在持续指令微调过程中出现的“灾难性遗忘”（Catastrophic Forgetting, CF）现象。以下是文章方案的概要总结：\n\n1. **研究背景与问题**：\n   - 灾难性遗忘是指模型在学习新任务时遗忘先前学到的知识，导致旧任务性能下降。\n   - 随着LLMs在实际应用中的广泛使用，持续微调特定任务可能导致模型遗忘其原有的通用知识，影响整体性能。\n\n2. **研究目标**：\n   - 探讨LLMs在持续指令微调过程中是否会发生灾难性遗忘。\n   - 分析模型规模、架构以及通用指令微调对遗忘现象的影响。\n   - 提出缓解遗忘现象的方法。\n\n3. **实验设计**：\n   - 选取多种LLMs（如BLOOMZ、mT0、LLAMA、ALPACA），在不同规模（1b至7b参数）下进行实验。\n   - 采用五个指令任务（文本简化、共情对话生成、问题生成、解释生成、标题生成）进行持续微调。\n   - 从领域知识、推理能力和阅读理解三个维度评估模型的遗忘程度，并考察模型偏见的变化。\n\n4. **主要发现**：\n   - **遗忘普遍存在**：所有实验模型在持续微调过程中均表现出不同程度的遗忘，尤其在阅读理解任务中遗忘最严重。\n   - **模型规模的影响**：随着模型规模增大（1b至7b），遗忘现象加剧，可能是因为大模型初始性能更强，微调时性能下降更显著。\n   - **模型架构的影响**：解码器-only架构（如BLOOMZ）相比编码器-解码器架构（如mT0）在持续微调中遗忘较少，表现更优。\n   - **通用指令微调的作用**：通用指令微调（如ALPACA对LLAMA的微调）有助于缓解后续特定任务微调中的遗忘现象。\n   - **偏见缓解**：持续微调过程中，模型的语言偏见（如性别、种族等）有所减轻。\n\n5. **缓解遗忘的方法**：\n   - 在持续微调中混合通用指令数据，可有效减轻遗忘现象。\n   - 通用指令微调为模型提供了更广泛的知识基础，有助于在后续任务中保留更多通用能力。\n\n6. **结论与展望**：\n   - 灾难性遗忘是LLMs持续微调中的普遍问题，需引起重视。\n   - 未来研究可探索更大规模模型（如70b以上）的遗忘现象，以及更有效的缓解方法。\n   - 实际应用中，开发者需警惕微调导致的知识遗忘，确保模型性能的稳定性和可靠性。\n\n文章通过实证研究为LLMs的持续学习提供了重要见解，并为缓解灾难性遗忘提供了可行方向。"
+      }
+    ],
+    "retrieve_author_results": {
+      "google_author_result": [
+        {
+          "entryId": "https://dl.acm.org/doi/abs/10.1145/3611651",
+          "updated": null,
+          "published": "2023",
+          "title": "Pre-trained language models in biomedical domain: A systematic survey",
+          "authors": [
+            "B Wang",
+            " Q Xie",
+            " J Pei",
+            " Z Chen",
+            " P Tiwari",
+            " Z Li… - ACM Computing …",
+            " 2023 - dl.acm.org"
+          ],
+          "summary": "… They evaluated these models on BioNER with limited labeled training data, and the BluBERT pretrained on MedMentions has the best performance overall. Moreover, for the scenarios …",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": null,
+          "categories": null,
+          "links": null,
+          "pdfUrl": null,
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "https://pubsonline.informs.org/doi/abs/10.1287/opre.2024.1233",
+          "updated": null,
+          "published": "2025",
+          "title": "Orlm: A customizable framework in training large models for automated optimization modeling",
+          "authors": [
+            "C Huang",
+            " Z Tang",
+            " S Hu",
+            " R Jiang",
+            " X Zheng… - Operations …",
+            " 2025 - pubsonline.informs.org"
+          ],
+          "summary": "… Although ORLMs demonstrate strong performance in optimization modeling tasks, we also evaluate their efficacy on general large language model benchmarks after domain-specific …",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": null,
+          "categories": null,
+          "links": null,
+          "pdfUrl": null,
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "https://arxiv.org/abs/2305.15075",
+          "updated": null,
+          "published": "2023",
+          "title": "Huatuogpt, towards taming language model to be a doctor",
+          "authors": [
+            "H Zhang",
+            " J Chen",
+            " F Jiang",
+            " F Yu",
+            " Z Chen",
+            " J Li… - arXiv preprint arXiv …",
+            " 2023 - arxiv.org"
+          ],
+          "summary": "… In this paper, we present HuatuoGPT, a large language model (LLM) for medical consultation. The core recipe of HuatuoGPT is to leverage both distilled data from ChatGPT and real-…",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": null,
+          "categories": null,
+          "links": null,
+          "pdfUrl": null,
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": "文章《HuatuoGPT：驯服语言模型成为医生》提出了一种专为医疗咨询设计的大语言模型（LLM）——HuatuoGPT。其核心方案是结合两种数据来源进行监督微调：一是从ChatGPT蒸馏出的数据，二是来自真实医生的实际对话数据。ChatGPT生成的回答虽然详尽、结构良好且信息丰富，但在许多医疗场景（如综合诊断）中无法像医生一样表现。作者认为，真实医生数据可以弥补这一不足，使模型更贴近医生的行为模式。\n\n为了充分利用两种数据的优势，HuatuoGPT采用强化学习从AI反馈（RLAIF）的方法，训练奖励模型以对齐语言模型与两种数据的优点。此外，文章提出了一套全面的评估体系（包括自动和人工指标），实验结果表明，HuatuoGPT在GPT-4评估、人工评估和医学基准数据集中均达到开源LLM中的最先进水平。值得注意的是，通过引入真实医生数据和RLAIF方法，HuatuoGPT在多数情况下甚至超越了其“教师模型”ChatGPT。\n\n代码、数据和模型已在GitHub公开，同时提供在线演示。这一研究为医疗领域语言模型的开发提供了重要参考。"
+        },
+        {
+          "entryId": "https://arxiv.org/abs/2403.03640",
+          "updated": null,
+          "published": "2024",
+          "title": "Apollo: A lightweight multilingual medical LLM towards democratizing medical AI to 6B people",
+          "authors": [
+            "X Wang",
+            " N Chen",
+            " J Chen",
+            " Y Wang",
+            " G Zhen… - arXiv preprint arXiv …",
+            " 2024 - arxiv.org"
+          ],
+          "summary": "… Moreover, we average the weights of these six LLM variants and obtain a new model that does not need further training, denoted as ‘weight average’. In the multilingual training setting, …",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": null,
+          "categories": null,
+          "links": null,
+          "pdfUrl": null,
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "https://dl.acm.org/doi/abs/10.1145/3677375",
+          "updated": null,
+          "published": "2024",
+          "title": "On Elastic Language Models",
+          "authors": [
+            "C Zhang",
+            " B Wang",
+            " D Song - ACM Transactions on Information Systems",
+            " 2024 - dl.acm.org"
+          ],
+          "summary": "… Knowledge distillation offers an opportunity to compress a large language model to a small one, in order to reach a reasonable latency-performance tradeoff. However, for scenarios …",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": null,
+          "categories": null,
+          "links": null,
+          "pdfUrl": null,
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        }
+      ],
+      "arxiv_author_result": [
+        {
+          "entryId": "http://arxiv.org/abs/2403.02884v1",
+          "updated": "2024-03-05T11:42:59",
+          "published": "2024-03-05T11:42:59",
+          "title": "MathScale: Scaling Instruction Tuning for Mathematical Reasoning",
+          "authors": [
+            "Zhengyang Tang",
+            "Xingxing Zhang",
+            "Benyou Wang",
+            "Furu Wei"
+          ],
+          "summary": "  Large language models (LLMs) have demonstrated remarkable capabilities in\nproblem-solving. However, their proficiency in solving mathematical problems\nremains inadequate. We propose MathScale, a simple and scalable method to\ncreate high-quality mathematical reasoning data using frontier LLMs (e.g., {\\tt\nGPT-3.5}). Inspired by the cognitive mechanism in human mathematical learning,\nit first extracts topics and knowledge points from seed math questions and then\nbuild a concept graph, which is subsequently used to generate new math\nquestions. MathScale exhibits effective scalability along the size axis of the\nmath dataset that we generate. As a result, we create a mathematical reasoning\ndataset (MathScaleQA) containing two million math question-answer pairs. To\nevaluate mathematical reasoning abilities of LLMs comprehensively, we construct\n{\\sc MwpBench}, a benchmark of Math Word Problems, which is a collection of ten\ndatasets (including GSM8K and MATH) covering K-12, college, and competition\nlevel math problems. We apply MathScaleQA to fine-tune open-source LLMs (e.g.,\nLLaMA-2 and Mistral), resulting in significantly improved capabilities in\nmathematical reasoning. Evaluated on {\\sc MwpBench}, MathScale-7B achieves\nstate-of-the-art performance across all datasets, surpassing its best peers of\nequivalent size by 42.9\\% in micro average accuracy and 43.7\\% in macro average\naccuracy, respectively.\n",
+          "comment": "Work in progress",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2403.02884v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2403.02884v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2403.02884v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2405.05955v4",
+          "updated": "2025-06-14T01:36:54",
+          "published": "2024-05-09T17:49:04",
+          "title": "Smurfs: Multi-Agent System using Context-Efficient DFSDT for Tool Planning",
+          "authors": [
+            "Junzhi Chen",
+            "Juhao Liang",
+            "Benyou Wang"
+          ],
+          "summary": "  Teaching large language models (LLMs) to use tools for solving complex\nproblems can grant them human-like reasoning abilities. ReAct and its variants\nare popular frameworks for tool use in both single-agent and multi-agent\nsystems. To address issues like error propagation and limited exploration in\nReAct, the Deep First Search Decision Tree (DFSDT) was proposed, but it faces\nchallenges such as rollback instability, redundant context, and premature\ntermination in single-agent settings. We introduce \"Smurfs,\" a novel\nmulti-agent system (MAS) that enhances DFSDT with a modular, context-efficient,\nand training-free design. Smurfs surpasses baseline methods in both the\nopen-ended StableToolBench and the closed-ended HotpotQA tasks, reducing token\nusage by 60.9\\% compared to DFSDT and enabling Mistral-7b to perform on par\nwith GPT-4-DFSDT. Extensive ablation studies confirm the effectiveness of\nSmurfs' core components, offering valuable insights for the construction and\ninterpretation of MAS, and paving the way for future exploration.\n",
+          "comment": null,
+          "journalRef": "Proceedings of the 2025 Conference of the Nations of the Americas\n  Chapter of the Association for Computational Linguistics: Human Language\n  Technologies (Volume 1: Long Papers)",
+          "doi": "10.18653/v1/2025.naacl-long.169",
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://dx.doi.org/10.18653/v1/2025.naacl-long.169",
+              "title": "doi",
+              "rel": "related",
+              "contentType": ""
+            },
+            {
+              "href": "http://arxiv.org/abs/2405.05955v4",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2405.05955v4",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2405.05955v4",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2502.00271v1",
+          "updated": "2025-02-01T02:08:49",
+          "published": "2025-02-01T02:08:49",
+          "title": "Scaling Flaws of Verifier-Guided Search in Mathematical Reasoning",
+          "authors": [
+            "Fei Yu",
+            "Yingru Li",
+            "Benyou Wang"
+          ],
+          "summary": "  Large language models (LLMs) struggle with multi-step reasoning, where\ninference-time scaling has emerged as a promising strategy for performance\nimprovement. Verifier-guided search outperforms repeated sampling when sample\nsize is limited by selecting and prioritizing valid reasoning paths. However,\nwe identify a critical limitation: scaling flaws, prevalent across different\nmodels (Mistral 7B and DeepSeekMath 7B), benchmarks (GSM8K and MATH), and\nverifiers (outcome value models and process reward models). As sample size\nincreases, verifier-guided search exhibits diminishing advantages and\neventually underperforms repeated sampling. Our analysis attributes this to\nverifier failures, where imperfect verifiers misrank candidates and erroneously\nprune all valid paths. These issues are further exacerbated in challenging and\nout-of-distribution problems, restricting search effectiveness. To mitigate\nverifier failures, we explore reducing reliance on verifiers and conduct\npreliminary investigations using two simple methods. Our findings reveal\nfundamental limitations in verifier-guided search and suggest future\ndirections.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2502.00271v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2502.00271v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2502.00271v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2311.09724v2",
+          "updated": "2024-04-01T13:50:51",
+          "published": "2023-11-16T09:56:28",
+          "title": "OVM, Outcome-supervised Value Models for Planning in Mathematical Reasoning",
+          "authors": [
+            "Fei Yu",
+            "Anningzhe Gao",
+            "Benyou Wang"
+          ],
+          "summary": "  Large language models (LLMs) often struggle with maintaining accuracy\nthroughout multiple multiple reasoning steps, especially in mathematical\nreasoning where an error in earlier steps can propagate to subsequent ones and\nit ultimately leading to an incorrect answer. To reduce error propagation,\nguided decoding is employed to direct the LM decoding on a step-by-step basis.\nWe argue that in guided decoding, assessing the potential of an incomplete\nreasoning path can be more advantageous than simply ensuring per-step\ncorrectness, as the former approach leads towards a correct final answer. This\ntransforms the task into a $\\textit{value estimation}$ problem in planning.\n  Inspired by the findings that $\\textit{outcome supervision for guided\ndecoding essentially acts as a value model}$, we propose Outcome-supervised\nValue Model (OVM) that employs outcome supervision for training a value model,\nwhich prioritizes steps that lead to accurate conclusions. Furthermore, the OVM\neliminates the need for labor-intensive annotations of step-level correctness,\nthereby significantly enhancing its scalability. Our experiments on two\nmulti-step mathematical reasoning datasets, GSM8K and Game of 24, demonstrate\nthe superior performance of the OVM model. Notably, in GSM8K, our\n$\\textbf{OVM-7B model achieves state-of-the-art results among LLMs up to 13B\nparameters}$; especially it does not utilize GPT-4 or code execution. These\nfindings offer a novel perspective on the role of outcome supervision in\ntraining value models for multi-step reasoning tasks and provide theoretical\njustification for its advantage in value estimation for guided decoding.\n",
+          "comment": "Accepted to NAACL findings.\n  https://github.com/FreedomIntelligence/OVM",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.AI",
+          "categories": [
+            "cs.AI",
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2311.09724v2",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2311.09724v2",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2311.09724v2",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2311.07204v1",
+          "updated": "2023-11-13T09:55:52",
+          "published": "2023-11-13T09:55:52",
+          "title": "On Elastic Language Models",
+          "authors": [
+            "Chen Zhang",
+            "Benyou Wang",
+            "Dawei Song"
+          ],
+          "summary": "  Large-scale pretrained language models have achieved compelling performance\nin a wide range of language understanding and information retrieval tasks.\nKnowledge distillation offers an opportunity to compress a large language model\nto a small one, in order to reach a reasonable latency-performance tradeoff.\nHowever, for scenarios where the number of requests (e.g., queries submitted to\na search engine) is highly variant, the static tradeoff attained by the\ncompressed language model might not always fit. Once a model is assigned with a\nstatic tradeoff, it could be inadequate in that the latency is too high when\nthe number of requests is large or the performance is too low when the number\nof requests is small. To this end, we propose an elastic language model\n(ElasticLM) that elastically adjusts the tradeoff according to the request\nstream. The basic idea is to introduce a compute elasticity to the compressed\nlanguage model, so that the tradeoff could vary on-the-fly along scalable and\ncontrollable compute. Specifically, we impose an elastic structure to enable\nElasticLM with compute elasticity and design an elastic optimization to learn\nElasticLM under compute elasticity. To serve ElasticLM, we apply an elastic\nschedule. Considering the specificity of information retrieval, we adapt\nElasticLM to dense retrieval and reranking and present ElasticDenser and\nElasticRanker respectively. Offline evaluation is conducted on a language\nunderstanding benchmark GLUE; and several information retrieval tasks including\nNatural Question, Trivia QA, and MS MARCO. The results show that ElasticLM\nalong with ElasticDenser and ElasticRanker can perform correctly and\ncompetitively compared with an array of static baselines. Furthermore, online\nsimulation with concurrency is also carried out. The results demonstrate that\nElasticLM can provide elastic tradeoffs with respect to varying request stream.\n",
+          "comment": "27 pages, 11 figures, 9 tables",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.IR",
+          "categories": [
+            "cs.IR",
+            "cs.LG"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2311.07204v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2311.07204v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2311.07204v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2407.13301v2",
+          "updated": "2024-09-15T08:43:17",
+          "published": "2024-07-18T09:06:27",
+          "title": "CoD, Towards an Interpretable Medical Agent using Chain of Diagnosis",
+          "authors": [
+            "Junying Chen",
+            "Chi Gui",
+            "Anningzhe Gao",
+            "Ke Ji",
+            "Xidong Wang",
+            "Xiang Wan",
+            "Benyou Wang"
+          ],
+          "summary": "  The field of medical diagnosis has undergone a significant transformation\nwith the advent of large language models (LLMs), yet the challenges of\ninterpretability within these models remain largely unaddressed. This study\nintroduces Chain-of-Diagnosis (CoD) to enhance the interpretability of\nLLM-based medical diagnostics. CoD transforms the diagnostic process into a\ndiagnostic chain that mirrors a physician's thought process, providing a\ntransparent reasoning pathway. Additionally, CoD outputs the disease confidence\ndistribution to ensure transparency in decision-making. This interpretability\nmakes model diagnostics controllable and aids in identifying critical symptoms\nfor inquiry through the entropy reduction of confidences. With CoD, we\ndeveloped DiagnosisGPT, capable of diagnosing 9604 diseases. Experimental\nresults demonstrate that DiagnosisGPT outperforms other LLMs on diagnostic\nbenchmarks. Moreover, DiagnosisGPT provides interpretability while ensuring\ncontrollability in diagnostic rigor.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2407.13301v2",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2407.13301v2",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2407.13301v2",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": "文章《CoD, Towards an Interpretable Medical Agent using Chain of Diagnosis》提出了一种名为“诊断链”（Chain of Diagnosis, CoD）的新方法，旨在提升基于大语言模型（LLMs）的医疗诊断系统的可解释性与可控性。文章的核心方案概要如下：\n\n1. **问题背景与挑战**：\n   - 当前LLMs在自动诊断任务中存在两大问题：一是倾向于在未充分询问症状的情况下直接做出诊断（任意诊断），二是症状询问能力不足，导致诊断准确率难以提升。\n   - 缺乏可解释性使得模型决策过程不透明，难以确保其符合医学伦理和分析标准。\n\n2. **CoD方法设计**：\n   - CoD通过将诊断过程转化为一个透明的“诊断链”，模拟医生的思维过程，包含五个步骤：症状抽象、候选疾病召回、诊断推理、置信度评估和决策制定。\n   - 引入疾病置信度分布，使模型决策基于置信度阈值（τ），从而实现可控性。高置信度表示模型对某疾病的诊断更有把握。\n   - 通过熵减少机制优化症状询问策略，选择能最大程度降低诊断不确定性的症状进行询问，提高诊断效率。\n\n3. **训练数据构建**：\n   - 为避免患者隐私问题，文章提出从在线疾病百科全书合成患者病例数据，构建包含9,604种疾病的数据库，并生成48,020个合成病例用于训练。\n   - 使用GPT-4生成结构化病例数据，确保数据多样性和可靠性。\n\n4. **模型实现与实验**：\n   - 基于CoD方法，开发了诊断模型DiagnosisGPT，支持诊断9,604种疾病。\n   - 实验结果表明，DiagnosisGPT在多个诊断基准测试中优于其他LLMs，且通过调整置信度阈值（τ），可以在诊断准确率和询问轮次之间实现可控权衡。\n   - 在DxBench基准测试中，DiagnosisGPT在τ=0.6时达到最高准确率（64.5%），且置信度与准确率高度一致，验证了其可靠性。\n\n5. **可解释性与可控性**：\n   - CoD通过诊断链提供透明的推理路径，帮助医生理解模型决策过程。\n   - 置信度分布和熵减少机制使模型能够动态调整诊断策略，确保诊断过程的严谨性和高效性。\n\n6. **贡献与意义**：\n   - 提出CoD方法，增强LLMs在医疗诊断中的可解释性。\n   - 提供低成本、无隐私风险的合成数据构建方法，支持大规模疾病诊断模型训练。\n   - 开发DiagnosisGPT模型，推动医疗AI的发展，同时为医生提供辅助诊断工具，提升临床效率。\n\n总结：CoD方法通过透明的诊断链和置信度驱动的决策机制，显著提升了LLMs在医疗诊断中的可解释性、可控性和准确性，为医疗AI的进一步发展提供了新的解决方案。"
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2501.00353v1",
+          "updated": "2024-12-31T09:00:51",
+          "published": "2024-12-31T09:00:51",
+          "title": "RAG-Instruct: Boosting LLMs with Diverse Retrieval-Augmented Instructions",
+          "authors": [
+            "Wanlong Liu",
+            "Junying Chen",
+            "Ke Ji",
+            "Li Zhou",
+            "Wenyu Chen",
+            "Benyou Wang"
+          ],
+          "summary": "  Retrieval-Augmented Generation (RAG) has emerged as a key paradigm for\nenhancing large language models (LLMs) by incorporating external knowledge.\nHowever, current RAG methods face two limitations: (1) they only cover limited\nRAG scenarios. (2) They suffer from limited task diversity due to the lack of a\ngeneral RAG dataset. To address these limitations, we propose RAG-Instruct, a\ngeneral method for synthesizing diverse and high-quality RAG instruction data\nbased on any source corpus. Our approach leverages (1) five RAG paradigms,\nwhich encompass diverse query-document relationships, and (2) instruction\nsimulation, which enhances instruction diversity and quality by utilizing the\nstrengths of existing instruction datasets. Using this method, we construct a\n40K instruction dataset from Wikipedia, comprehensively covering diverse RAG\nscenarios and tasks. Experiments demonstrate that RAG-Instruct effectively\nenhances LLMs' RAG capabilities, achieving strong zero-shot performance and\nsignificantly outperforming various RAG baselines across a diverse set of\ntasks. RAG-Instruct is publicly available at\nhttps://github.com/FreedomIntelligence/RAG-Instruct.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2501.00353v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2501.00353v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2501.00353v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2406.00606v2",
+          "updated": "2024-06-06T22:48:35",
+          "published": "2024-06-02T03:36:37",
+          "title": "LLMs Could Autonomously Learn Without External Supervision",
+          "authors": [
+            "Ke Ji",
+            "Junying Chen",
+            "Anningzhe Gao",
+            "Wenya Xie",
+            "Xiang Wan",
+            "Benyou Wang"
+          ],
+          "summary": "  In the quest for super-human performance, Large Language Models (LLMs) have\ntraditionally been tethered to human-annotated datasets and predefined training\nobjectives-a process that is both labor-intensive and inherently limited. This\npaper presents a transformative approach: Autonomous Learning for LLMs, a\nself-sufficient learning paradigm that frees models from the constraints of\nhuman supervision. This method endows LLMs with the ability to self-educate\nthrough direct interaction with text, akin to a human reading and comprehending\nliterature. Our approach eliminates the reliance on annotated data, fostering\nan Autonomous Learning environment where the model independently identifies and\nreinforces its knowledge gaps. Empirical results from our comprehensive\nexperiments, which utilized a diverse array of learning materials and were\nevaluated against standard public quizzes, reveal that Autonomous Learning\noutstrips the performance of both Pre-training and Supervised Fine-Tuning\n(SFT), as well as retrieval-augmented methods. These findings underscore the\npotential of Autonomous Learning to not only enhance the efficiency and\neffectiveness of LLM training but also to pave the way for the development of\nmore advanced, self-reliant AI systems.\n",
+          "comment": "20 pages, 8 figures",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2406.00606v2",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2406.00606v2",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2406.00606v2",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2406.18034v1",
+          "updated": "2024-06-26T03:08:24",
+          "published": "2024-06-26T03:08:24",
+          "title": "LLMs for Doctors: Leveraging Medical LLMs to Assist Doctors, Not Replace Them",
+          "authors": [
+            "Wenya Xie",
+            "Qingying Xiao",
+            "Yu Zheng",
+            "Xidong Wang",
+            "Junying Chen",
+            "Ke Ji",
+            "Anningzhe Gao",
+            "Xiang Wan",
+            "Feng Jiang",
+            "Benyou Wang"
+          ],
+          "summary": "  The recent success of Large Language Models (LLMs) has had a significant\nimpact on the healthcare field, providing patients with medical advice,\ndiagnostic information, and more. However, due to a lack of professional\nmedical knowledge, patients are easily misled by generated erroneous\ninformation from LLMs, which may result in serious medical problems. To address\nthis issue, we focus on tuning the LLMs to be medical assistants who\ncollaborate with more experienced doctors. We first conduct a two-stage survey\nby inspiration-feedback to gain a broad understanding of the real needs of\ndoctors for medical assistants. Based on this, we construct a Chinese medical\ndataset called DoctorFLAN to support the entire workflow of doctors, which\nincludes 92K Q\\&A samples from 22 tasks and 27 specialists. Moreover, we\nevaluate LLMs in doctor-oriented scenarios by constructing the\nDoctorFLAN-\\textit{test} containing 550 single-turn Q\\&A and DotaBench\ncontaining 74 multi-turn conversations. The evaluation results indicate that\nbeing a medical assistant still poses challenges for existing open-source\nmodels, but DoctorFLAN can help them significantly. It demonstrates that the\ndoctor-oriented dataset and benchmarks we construct can complement existing\npatient-oriented work and better promote medical LLMs research.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2406.18034v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2406.18034v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2406.18034v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": "文章《LLMs as for Doctors: Leveraging Medical LLMs to Assist Doctors, Not Replace Them》提出了一种新的医疗大语言模型（LLM）应用范式，即“LLMs for Doctors”，旨在将LLM作为医生的助手，而非替代医生。文章的核心方案概要如下：\n\n1. **问题背景与动机**：\n   - 当前医疗LLM主要面向患者提供在线问诊服务，但由于患者缺乏专业知识，容易被模型生成的错误信息误导，带来医疗风险。\n   - 为解决这一问题，文章提出将LLM重新定位为医生的助手，由医生监督和纠正模型输出，确保医疗安全。\n\n2. **医生需求调研**：\n   - 通过两阶段的启发式反馈调查，识别医生在日常工作中最需要LLM协助的任务，包括分诊、病例总结、药物查询和术前教育等。\n\n3. **数据集构建**：\n   - 构建了中文医疗数据集**DoctorFLAN**，涵盖医生工作流程中的22个任务和27个专科，包含约92K个问答样本。\n   - 开发了多轮对话评估基准**DotaBench**，用于评估LLM在真实医疗场景中的表现。\n\n4. **模型评估与结果**：\n   - 在DoctorFLAN-test和DotaBench上评估了现有医疗LLM和通用LLM，发现大多数现有模型在医生导向任务中表现不佳。\n   - 基于DoctorFLAN训练的模型**DotaGPT**显著优于其他模型，接近GPT-4和Claude-3的性能，证明了DoctorFLAN数据集的有效性。\n\n5. **任务优先级分析**：\n   - 分析了医生认为最有效的任务，如分诊、病例总结和术前教育，这些任务因重复性高、风险低或信息需求大，适合优先部署LLM助手。\n\n6. **贡献与意义**：\n   - 提出了“LLMs for Doctors”的新范式，填补了现有医疗LLM研究在医生助手角色上的空白。\n   - 构建了全面的训练数据集和评估基准，推动了医疗LLM在真实临床场景中的应用。\n\n文章强调，LLM作为医生助手的模式不仅更安全，还能有效提升医疗效率，未来应优先在低风险、高重复性任务中部署，并逐步扩展到更复杂的医疗场景。"
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2412.20070v2",
+          "updated": "2025-05-31T11:45:12",
+          "published": "2024-12-28T07:50",
+          "title": "Exploring Compositional Generalization of Multimodal LLMs for Medical Imaging",
+          "authors": [
+            "Zhenyang Cai",
+            "Junying Chen",
+            "Rongsheng Wang",
+            "Weihong Wang",
+            "Yonglin Deng",
+            "Dingjie Song",
+            "Yize Chen",
+            "Zixu Zhang",
+            "Benyou Wang"
+          ],
+          "summary": "  Medical imaging provides essential visual insights for diagnosis, and\nmultimodal large language models (MLLMs) are increasingly utilized for its\nanalysis due to their strong generalization capabilities; however, the\nunderlying factors driving this generalization remain unclear. Current research\nsuggests that multi-task training outperforms single-task as different tasks\ncan benefit each other, but they often overlook the internal relationships\nwithin these tasks. To analyze this phenomenon, we attempted to employ\ncompositional generalization (CG), which refers to the models' ability to\nunderstand novel combinations by recombining learned elements, as a guiding\nframework. Since medical images can be precisely defined by Modality,\nAnatomical area, and Task, naturally providing an environment for exploring CG,\nwe assembled 106 medical datasets to create Med-MAT for comprehensive\nexperiments. The experiments confirmed that MLLMs can use CG to understand\nunseen medical images and identified CG as one of the main drivers of the\ngeneralization observed in multi-task training. Additionally, further studies\ndemonstrated that CG effectively supports datasets with limited data and\nconfirmed that MLLMs can achieve CG across classification and detection tasks,\nunderscoring its broader generalization potential. Med-MAT is available at\nhttps://github.com/FreedomIntelligence/Med-MAT.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CV",
+          "categories": [
+            "cs.CV",
+            "cs.AI",
+            "cs.CL",
+            "cs.LG"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2412.20070v2",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2412.20070v2",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2412.20070v2",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2403.04790v1",
+          "updated": "2024-03-04T10:00:55",
+          "published": "2024-03-04T10:00:55",
+          "title": "Online Training of Large Language Models: Learn while chatting",
+          "authors": [
+            "Juhao Liang",
+            "Ziwei Wang",
+            "Zhuoheng Ma",
+            "Jianquan Li",
+            "Zhiyi Zhang",
+            "Xiangbo Wu",
+            "Benyou Wang"
+          ],
+          "summary": "  Large Language Models(LLMs) have dramatically revolutionized the field of\nNatural Language Processing(NLP), offering remarkable capabilities that have\ngarnered widespread usage. However, existing interaction paradigms between LLMs\nand users are constrained by either inflexibility, limitations in\ncustomization, or a lack of persistent learning. This inflexibility is\nparticularly evident as users, especially those without programming skills,\nhave restricted avenues to enhance or personalize the model. Existing\nframeworks further complicate the model training and deployment process due to\ntheir computational inefficiencies and lack of user-friendly interfaces. To\novercome these challenges, this paper introduces a novel interaction\nparadigm-'Online Training using External Interactions'-that merges the benefits\nof persistent, real-time model updates with the flexibility for individual\ncustomization through external interactions such as AI agents or online/offline\nknowledge bases.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.AI"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2403.04790v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2403.04790v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2403.04790v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2308.08833v2",
+          "updated": "2024-04-04T15:16:57",
+          "published": "2023-08-17T07:51:23",
+          "title": "CMB: A Comprehensive Medical Benchmark in Chinese",
+          "authors": [
+            "Xidong Wang",
+            "Guiming Hardy Chen",
+            "Dingjie Song",
+            "Zhiyi Zhang",
+            "Zhihong Chen",
+            "Qingying Xiao",
+            "Feng Jiang",
+            "Jianquan Li",
+            "Xiang Wan",
+            "Benyou Wang",
+            "Haizhou Li"
+          ],
+          "summary": "  Large Language Models (LLMs) provide a possibility to make a great\nbreakthrough in medicine. The establishment of a standardized medical benchmark\nbecomes a fundamental cornerstone to measure progression. However, medical\nenvironments in different regions have their local characteristics, e.g., the\nubiquity and significance of traditional Chinese medicine within China.\nTherefore, merely translating English-based medical evaluation may result in\n\\textit{contextual incongruities} to a local region. To solve the issue, we\npropose a localized medical benchmark called CMB, a Comprehensive Medical\nBenchmark in Chinese, designed and rooted entirely within the native Chinese\nlinguistic and cultural framework. While traditional Chinese medicine is\nintegral to this evaluation, it does not constitute its entirety. Using this\nbenchmark, we have evaluated several prominent large-scale LLMs, including\nChatGPT, GPT-4, dedicated Chinese LLMs, and LLMs specialized in the medical\ndomain. We hope this benchmark provide first-hand experience in existing LLMs\nfor medicine and also facilitate the widespread adoption and enhancement of\nmedical LLMs within China. Our data and code are publicly available at\nhttps://github.com/FreedomIntelligence/CMB.\n",
+          "comment": "Accepted to NAACL 2024 Main Conference",
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.AI"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2308.08833v2",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2308.08833v2",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2308.08833v2",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2305.15075v1",
+          "updated": "2023-05-24T11:56:01",
+          "published": "2023-05-24T11:56:01",
+          "title": "HuatuoGPT, towards Taming Language Model to Be a Doctor",
+          "authors": [
+            "Hongbo Zhang",
+            "Junying Chen",
+            "Feng Jiang",
+            "Fei Yu",
+            "Zhihong Chen",
+            "Jianquan Li",
+            "Guiming Chen",
+            "Xiangbo Wu",
+            "Zhiyi Zhang",
+            "Qingying Xiao",
+            "Xiang Wan",
+            "Benyou Wang",
+            "Haizhou Li"
+          ],
+          "summary": "  In this paper, we present HuatuoGPT, a large language model (LLM) for medical\nconsultation. The core recipe of HuatuoGPT is to leverage both\n\\textit{distilled data from ChatGPT} and \\textit{real-world data from doctors}\nin the supervised fine-tuned stage. The responses of ChatGPT are usually\ndetailed, well-presented and informative while it cannot perform like a doctor\nin many aspects, e.g. for integrative diagnosis. We argue that real-world data\nfrom doctors would be complementary to distilled data in the sense the former\ncould tame a distilled language model to perform like doctors. To better\nleverage the strengths of both data, we train a reward model to align the\nlanguage model with the merits that both data bring, following an RLAIF\n(reinforced learning from AI feedback) fashion. To evaluate and benchmark the\nmodels, we propose a comprehensive evaluation scheme (including automatic and\nmanual metrics). Experimental results demonstrate that HuatuoGPT achieves\nstate-of-the-art results in performing medical consultation among open-source\nLLMs in GPT-4 evaluation, human evaluation, and medical benchmark datasets. It\nis worth noting that by using additional real-world data and RLAIF, the\ndistilled language model (i.e., HuatuoGPT) outperforms its teacher model\nChatGPT in most cases. Our code, data, and models are publicly available at\n\\url{https://github.com/FreedomIntelligence/HuatuoGPT}. The online demo is\navailable at \\url{https://www.HuatuoGPT.cn/}.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.AI"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2305.15075v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2305.15075v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2305.15075v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": "文章《HuatuoGPT：驯服语言模型成为医生》提出了一种面向医疗咨询的大型语言模型（LLM）——HuatuoGPT。其核心方案是结合从ChatGPT蒸馏的数据和真实医生对话数据，在监督微调（SFT）阶段进行混合训练，并通过强化学习与AI反馈（RLAIF）进一步优化模型，使其兼具“医生般专业”和“患者友好”的特性。\n\n具体方案概要如下：\n\n1. **数据混合策略**：\n   - **蒸馏数据**：利用ChatGPT生成的医疗指令和对话数据，使模型具备流畅、结构清晰、信息丰富的对话能力。\n   - **真实数据**：采集真实医患对话，使模型学习医生的诊断逻辑、提问方式和专业术语，提升诊断准确性和交互能力。\n\n2. **两阶段训练方法**：\n   - **第一阶段（SFT）**：将蒸馏数据与真实数据混合，训练模型初步具备医生风格的对话能力。\n   - **第二阶段（RLAIF）**：引入奖励模型，通过AI反馈（如GPT-4评分）对模型输出进行强化学习优化，使其在保持信息丰富性的同时，更贴近医生的诊断行为。\n\n3. **评估体系**：\n   - 采用自动评估（GPT-4评分、BLEU、ROUGE等）和人工评估相结合的方式，全面衡量模型在单轮问答和多轮对话中的表现。\n   - 实验结果表明，HuatuoGPT在多个中文医疗基准数据集上达到SOTA水平，并在多数场景下优于ChatGPT和现有开源医疗模型。\n\n4. **核心优势**：\n   - 能够像医生一样主动提问，引导患者提供更详细的症状信息。\n   - 诊断和治疗建议更准确、个性化，而非泛泛而谈。\n   - 支持中文医疗场景，有助于缓解医疗资源分布不均的问题。\n\n5. **开源与应用**：\n   - 模型、训练数据和代码均已开源，便于学术研究和实际部署。\n   - 在线演示平台已上线，可供公众体验。\n\n总结：HuatuoGPT通过融合AI生成数据与真实医患数据，并结合RLAIF技术，成功“驯服”语言模型，使其在医疗咨询场景中表现得更像一名专业医生，兼具诊断能力和患者沟通技巧，为AI在医疗领域的落地提供了重要参考。"
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2304.10453v1",
+          "updated": "2023-04-20T16:50:04",
+          "published": "2023-04-20T16:50:04",
+          "title": "Phoenix: Democratizing ChatGPT across Languages",
+          "authors": [
+            "Zhihong Chen",
+            "Feng Jiang",
+            "Junying Chen",
+            "Tiannan Wang",
+            "Fei Yu",
+            "Guiming Chen",
+            "Hongbo Zhang",
+            "Juhao Liang",
+            "Chen Zhang",
+            "Zhiyi Zhang",
+            "Jianquan Li",
+            "Xiang Wan",
+            "Benyou Wang",
+            "Haizhou Li"
+          ],
+          "summary": "  This paper presents our efforts to democratize ChatGPT across language. We\nrelease a large language model \"Phoenix\", achieving competitive performance\namong open-source English and Chinese models while excelling in languages with\nlimited resources (covering both Latin and non-Latin languages). We believe\nthis work will be beneficial to make ChatGPT more accessible, especially in\ncountries where people cannot use ChatGPT due to restrictions from OpenAI or\nlocal goverments. Our data, code, and models are available at\nhttps://github.com/FreedomIntelligence/LLMZoo.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.AI"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2304.10453v1",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2304.10453v1",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2304.10453v1",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        },
+        {
+          "entryId": "http://arxiv.org/abs/2311.09774v2",
+          "updated": "2024-09-15T08:41:01",
+          "published": "2023-11-16T10:56:24",
+          "title": "HuatuoGPT-II, One-stage Training for Medical Adaption of LLMs",
+          "authors": [
+            "Junying Chen",
+            "Xidong Wang",
+            "Ke Ji",
+            "Anningzhe Gao",
+            "Feng Jiang",
+            "Shunian Chen",
+            "Hongbo Zhang",
+            "Dingjie Song",
+            "Wenya Xie",
+            "Chuyi Kong",
+            "Jianquan Li",
+            "Xiang Wan",
+            "Haizhou Li",
+            "Benyou Wang"
+          ],
+          "summary": "  Adapting a language model into a specific domain, a.k.a `domain adaption', is\na common practice when specialized knowledge, e.g. medicine, is not\nencapsulated in a general language model like Llama2. The challenge lies in the\nheterogeneity of data across the two training stages, as it varies in\nlanguages, genres, or formats. To tackle this and simplify the learning\nprotocol, we propose to transform heterogeneous data, from the both\npre-training and supervised stages, into a unified, simple input-output pair\nformat. We validate the new protocol in the domains where proprietary LLMs like\nChatGPT perform relatively poorly, such as Traditional Chinese Medicine. The\ndeveloped model, HuatuoGPT-II, has shown state-of-the-art performance in\nChinese medicine domain on a number of benchmarks, e.g. medical licensing\nexams. It even outperforms proprietary models like ChatGPT and GPT-4 in some\naspects, especially in Traditional Chinese Medicine. Expert manual evaluations\nfurther validate HuatuoGPT-II's advantages over existing LLMs. Notably,\nHuatuoGPT-II was benchmarked in a fresh Chinese National Medical Licensing\nExamination where it achieved the best performance, showcasing not only its\neffectiveness but also its generalization capabilities.\n",
+          "comment": null,
+          "journalRef": null,
+          "doi": null,
+          "primaryCategory": "cs.CL",
+          "categories": [
+            "cs.CL",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "links": [
+            {
+              "href": "http://arxiv.org/abs/2311.09774v2",
+              "title": "",
+              "rel": "alternate",
+              "contentType": "text/html"
+            },
+            {
+              "href": "http://arxiv.org/pdf/2311.09774v2",
+              "title": "pdf",
+              "rel": "related",
+              "contentType": "application/pdf"
+            }
+          ],
+          "pdfUrl": "http://arxiv.org/pdf/2311.09774v2",
+          "queryParam": "(\"Large Language Model\" OR \"LLM\" OR \"Deep Learning Language Model\" OR \"Natural Language Processing Model\" OR \"Large Language Model\" OR \"Data Normalization\" OR \"Data Unification\" OR \"Data Formatting\" OR \"Data Consistency Processing\" OR \"Data Standardization Processing\" OR \"Fine-tuning Dataset\" OR \"Labeled Training Data\" OR \"Instruction Fine-tuning Data\" OR \"Supervised Data\" OR \"Supervised Fine-tuning Data\" OR \"Weighted Sampling\" OR \"Dynamic Sampling\" OR \"Priority-based Sampling\" OR \"Probabilistic Sampling\" OR \"Priority Sampling Strategy\" OR \"Model Forgetting\" OR \"Performance Degradation\" OR \"Knowledge Overwriting\" OR \"Old Task Forgetting\" OR \"Training Drift\" OR \"Catastrophic Forgetting\")",
+          "paramCount": 0,
+          "finalResult": null
+        }
+      ]
+    },
+    "keyword_extract_results": [
+      {
+        "keyword": "大型语言模型",
+        "keywordVariants": [
+          "大语言模型",
+          "LLM",
+          "深度学习语言模型",
+          "自然语言处理模型"
+        ],
+        "antonyms": [],
+        "hypernyms": [
+          "人工智能模型",
+          "机器学习模型",
+          "神经网络模型",
+          "语言模型",
+          "生成模型"
+        ],
+        "hyponyms": [
+          "ChatGPT",
+          "BERT",
+          "XLNet",
+          "华佗-GPTII",
+          "Transformer模型"
+        ]
+      },
+      {
+        "keyword": "数据标准化处理",
+        "keywordVariants": [
+          "数据规范化",
+          "数据统一化",
+          "数据格式化",
+          "数据一致性处理"
+        ],
+        "antonyms": [
+          "数据混乱",
+          "数据异构",
+          "数据无序",
+          "数据冗余",
+          "数据噪声"
+        ],
+        "hypernyms": [
+          "数据处理",
+          "数据预处理",
+          "数据清洗",
+          "数据转换",
+          "信息处理"
+        ],
+        "hyponyms": [
+          "段落分段处理",
+          "数据去重",
+          "数据过滤",
+          "指令输出格式化",
+          "文本模板化"
+        ]
+      },
+      {
+        "keyword": "监督微调数据",
+        "keywordVariants": [
+          "微调数据集",
+          "标注训练数据",
+          "指令微调数据",
+          "有监督数据"
+        ],
+        "antonyms": [
+          "无监督数据",
+          "原始预训练数据",
+          "未标注数据",
+          "噪声数据",
+          "非结构化数据"
+        ],
+        "hypernyms": [
+          "训练数据",
+          "机器学习数据",
+          "标注数据",
+          "领域适应数据",
+          "模型优化数据"
+        ],
+        "hyponyms": [
+          "医学标注数据",
+          "人工标注语料",
+          "模型生成标注",
+          "指令响应对",
+          "问答对数据"
+        ]
+      },
+      {
+        "keyword": "优先采样策略",
+        "keywordVariants": [
+          "加权采样",
+          "动态采样",
+          "优先级采样",
+          "概率采样"
+        ],
+        "antonyms": [
+          "随机采样",
+          "均匀采样",
+          "无差别采样",
+          "固定采样",
+          "盲采样"
+        ],
+        "hypernyms": [
+          "数据采样方法",
+          "训练策略",
+          "模型优化策略",
+          "数据选择机制",
+          "学习调度"
+        ],
+        "hyponyms": [
+          "高优先级采样",
+          "混合采样",
+          "顺序采样",
+          "β调节采样",
+          "源优先级采样"
+        ]
+      },
+      {
+        "keyword": "灾难性遗忘",
+        "keywordVariants": [
+          "模型遗忘",
+          "性能退化",
+          "知识覆盖",
+          "旧任务遗忘",
+          "训练漂移"
+        ],
+        "antonyms": [
+          "知识保留",
+          "持续学习",
+          "模型稳定性",
+          "参数固化",
+          "增量学习成功"
+        ],
+        "hypernyms": [
+          "模型退化现象",
+          "训练问题",
+          "迁移学习缺陷",
+          "参数冲突",
+          "学习稳定性问题"
+        ],
+        "hyponyms": [
+          "领域适应遗忘",
+          "微调覆盖预训练",
+          "任务间干扰",
+          "参数漂移",
+          "分布偏移损失"
+        ]
+      }
+    ]
+  }

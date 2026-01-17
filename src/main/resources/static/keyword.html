@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>非专利检索智能体 - 关键词提取</title>
+    <link rel="stylesheet" href="styles-keyword.css">
+</head>
+<body>
+    <div class="container">
+        <h1>非专利检索智能体</h1>
+        <div class="form-section">
+            <h2>关键词提取</h2>
+            <form id="keywordForm">
+                <div class="form-group">
+                    <label for="patentContent">专利内容：</label>
+                    <textarea id="patentContent" placeholder="请输入专利内容"></textarea>
+                </div>
+
+                <div class="checkbox-group">
+                    <h3>提取设置：</h3>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="enableThink">
+                        <label for="enableThink">启用深度思考</label>
+                    </div>
+                </div>
+
+                <button type="submit">提取关键词</button>
+            </form>
+        </div>
+
+        <div class="result-section">
+            <h2>提取结果</h2>
+            <div id="loading" class="hidden">正在处理中...</div>
+            <div class="result-actions hidden" id="resultActions">
+                <button id="copyBtn" class="copy-button">复制JSON结果</button>
+                <button id="deleteBtn" class="delete-button">删除记录</button>
+            </div>
+            <div id="result" class="result-content"></div>
+        </div>
+    </div>
+
+    <script src="keyword-script.js"></script>
+</body>
+</html>

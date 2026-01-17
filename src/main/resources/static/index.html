@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>非专利检索智能体 - 综合查询</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>非专利检索智能体</h1>
+        <div class="form-section">
+            <h2>综合查询</h2>
+            <form id="patentForm">
+                <div class="form-group">
+                    <label for="patentContent">专利内容：</label>
+                    <textarea id="patentContent" placeholder="请输入专利内容"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="patentDate">申请日：</label>
+                    <input type="text" id="patentDate" placeholder="例如：2025-01-01">
+                </div>
+
+                <div class="form-group">
+                    <label for="patentAuthor">发明人英文名（多个发明人用逗号分隔）：</label>
+                    <input type="text" id="patentAuthor" placeholder="例如：San Zhang,Si Li">
+                </div>
+
+                <div class="form-group">
+                    <label for="keywordJson">关键词信息（JSON格式）：</label>
+                    <textarea id="keywordJson" placeholder='[{"keyword":"示例关键词","keywordVariants":["近义词1","近义词2"],"antonyms":["反义词1"],"hypernyms":["上位词1"],"hyponyms":["下位词1"]}]'></textarea>
+                    <div class="form-hint">可选：粘贴关键词JSON数据，留空则自动提取关键词</div>
+                </div>
+
+                <div class="checkbox-group">
+                    <h3>搜索引擎设置：</h3>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="enableArxiv">
+                        <label for="enableArxiv">启用 Arxiv 搜索</label>
+                        <input type="number" id="arxivMaxResult" min="1" value="5">
+                        <label for="arxivMaxResult">最大结果数</label>
+                    </div>
+
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="enableGoogle">
+                        <label for="enableGoogle">启用 Google 搜索</label>
+                        <input type="number" id="googleMaxResult" min="1" value="5">
+                        <label for="googleMaxResult">最大结果数</label>
+                    </div>
+
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="enableBaidu">
+                        <label for="enableBaidu">启用 百度 搜索</label>
+                        <input type="number" id="baiduMaxResult" min="1" value="5">
+                        <label for="baiduMaxResult">最大结果数</label>
+                    </div>
+
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="enableMetaso">
+                        <label for="enableMetaso">启用 秘塔 搜索</label>
+                        <input type="number" id="metasoMaxResult" min="1" value="5">
+                        <label for="metasoMaxResult">最大结果数</label>
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <h3>其他设置：</h3>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="enableThink">
+                        <label for="enableThink">启用深度思考</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="enableSummary">
+                        <label for="enableSummary">启用大模型总结</label>
+                    </div>
+                </div>
+
+                <button type="submit">提交查询</button>
+            </form>
+        </div>
+
+        <div class="result-section">
+            <h2>查询结果</h2>
+            <div id="loading" class="hidden">正在处理中...</div>
+            
+            <div id="resultTabs" class="result-tabs hidden">
+                <button class="tab-button active" data-tab="keywordTop5Result">关键字检索结果Top5</button>
+                <button class="tab-button" data-tab="authorTop5Result">发明人检索结果Top5</button>
+                <button class="tab-button" data-tab="intermediateResult">中间结果</button>
+            </div>
+            
+            <div id="keywordTop5Result" class="result-tab-content">
+                <h3>关键字检索结果Top5</h3>
+                <div id="keywordTop5ResultContent"></div>
+            </div>
+            
+            <div id="authorTop5Result" class="result-tab-content hidden">
+                <h3>发明人检索结果Top5</h3>
+                <div id="authorTop5ResultContent"></div>
+            </div>
+            
+            <div id="intermediateResult" class="result-tab-content hidden">
+                <h3>中间结果</h3>
+                <div class="sub-tabs">
+                    <button class="sub-tab-button active" data-sub-tab="keywordSearch">关键字全量检索结果</button>
+                    <button class="sub-tab-button" data-sub-tab="authorSearch">发明人全量检索结果</button>
+                    <button class="sub-tab-button" data-sub-tab="keywordInfo">关键字信息</button>
+                </div>
+                <div id="keywordSearch" class="sub-tab-content">
+                    <h4>关键字全量检索结果</h4>
+                    <div id="keywordSearchContent"></div>
+                </div>
+                <div id="authorSearch" class="sub-tab-content hidden">
+                    <h4>发明人全量检索结果</h4>
+                    <div id="authorSearchContent"></div>
+                </div>
+                <div id="keywordInfo" class="sub-tab-content hidden">
+                    <h4>关键字信息</h4>
+                    <div id="keywordInfoContent"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
