@@ -10,7 +10,7 @@ spring:
       fail-on-unknown-properties: false
   ai:
     dashscope:
-      api-key: ${AI_DASHSCOPE_API_KEY:sk-e7b8086cb4724d6e85e92f6302376fd0}
+      api-key: ${AI_DASHSCOPE_API_KEY:}
       base-url: https://dashscope.aliyuncs.com
       chat:
         options:
@@ -24,10 +24,10 @@ spring:
             enabled: true
         firecrawl:
           enabled: true
-          api-key: ${FIRECRAWL_API_KEY:fc-d3ff6ecb655c4dd8b0b404f2e0c2ce9c}
+          api-key: ${FIRECRAWL_API_KEY:}
         metaso:
           enabled: true
-          api-key: ${METASO_API_KEY:mk-2456C2C9E77C771C0F9561571FF86776}
+          api-key: ${METASO_API_KEY:}
         # 学术研究工具调用配置
         openalex:
           enabled: false
